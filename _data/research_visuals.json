@@ -1,0 +1,1417 @@
+{
+  "network": {
+    "focalId": "minza-haider",
+    "nodes": [
+      {
+        "id": "minza-haider",
+        "label": "Minza Haider",
+        "name": "Minza Haider",
+        "workIds": [
+          "publication-cb7f89f1115b",
+          "publication-0dce6a0cec8b",
+          "presentation-f3072eab3762",
+          "publication-bef4692e91e5",
+          "presentation-c464cbc497cb",
+          "presentation-a42dadac2a3c",
+          "presentation-c2f71560071b",
+          "presentation-e27f085306ac",
+          "presentation-5f6075e1ba5b",
+          "presentation-9c902ab790d8",
+          "presentation-b4af263d7bbe",
+          "publication-4fa1f235d825",
+          "publication-d33312a4fd90",
+          "publication-cd0a212cf445",
+          "presentation-d605bc473dc5",
+          "presentation-a50f4e227aac"
+        ],
+        "workCount": 16,
+        "publicationCount": 6,
+        "presentationCount": 10
+      },
+      {
+        "id": "matthew-davis",
+        "label": "Matthew Davis",
+        "name": "Matthew Davis",
+        "workIds": [
+          "publication-cb7f89f1115b",
+          "publication-0dce6a0cec8b",
+          "presentation-f3072eab3762",
+          "presentation-c464cbc497cb",
+          "presentation-a42dadac2a3c",
+          "presentation-c2f71560071b",
+          "presentation-e27f085306ac",
+          "presentation-5f6075e1ba5b",
+          "presentation-9c902ab790d8",
+          "presentation-b4af263d7bbe"
+        ],
+        "workCount": 10,
+        "publicationCount": 2,
+        "presentationCount": 8
+      },
+      {
+        "id": "amit-kumar",
+        "label": "Amit Kumar",
+        "name": "Amit Kumar",
+        "workIds": [
+          "publication-cb7f89f1115b",
+          "publication-0dce6a0cec8b",
+          "presentation-f3072eab3762",
+          "presentation-c464cbc497cb",
+          "presentation-a42dadac2a3c",
+          "presentation-c2f71560071b",
+          "presentation-e27f085306ac",
+          "presentation-5f6075e1ba5b",
+          "presentation-9c902ab790d8",
+          "presentation-b4af263d7bbe"
+        ],
+        "workCount": 10,
+        "publicationCount": 2,
+        "presentationCount": 8
+      },
+      {
+        "id": "anil-kumar",
+        "label": "Anil Kumar",
+        "name": "Anil Kumar",
+        "workIds": [
+          "publication-cd0a212cf445",
+          "presentation-d605bc473dc5",
+          "presentation-a50f4e227aac"
+        ],
+        "workCount": 3,
+        "publicationCount": 1,
+        "presentationCount": 2
+      },
+      {
+        "id": "jai-prakash",
+        "label": "Jai Prakash",
+        "name": "Jai Prakash",
+        "workIds": [
+          "publication-bef4692e91e5",
+          "publication-cd0a212cf445",
+          "presentation-d605bc473dc5",
+          "presentation-a50f4e227aac"
+        ],
+        "workCount": 4,
+        "publicationCount": 2,
+        "presentationCount": 2
+      },
+      {
+        "id": "gazala-habib",
+        "label": "Gazala Habib",
+        "name": "Gazala Habib",
+        "workIds": [
+          "publication-cd0a212cf445",
+          "presentation-d605bc473dc5",
+          "presentation-a50f4e227aac"
+        ],
+        "workCount": 3,
+        "publicationCount": 1,
+        "presentationCount": 2
+      },
+      {
+        "id": "akash-sharma",
+        "label": "Akash Sharma",
+        "name": "Akash Sharma",
+        "workIds": [
+          "publication-cd0a212cf445",
+          "presentation-d605bc473dc5",
+          "presentation-a50f4e227aac"
+        ],
+        "workCount": 3,
+        "publicationCount": 1,
+        "presentationCount": 2
+      },
+      {
+        "id": "tariq-mehmood",
+        "label": "Tariq Mehmood",
+        "name": "Tariq Mehmood",
+        "workIds": [
+          "publication-bef4692e91e5"
+        ],
+        "workCount": 1,
+        "publicationCount": 1,
+        "presentationCount": 0
+      },
+      {
+        "id": "licheng-peng",
+        "label": "Licheng Peng",
+        "name": "Licheng Peng",
+        "workIds": [
+          "publication-bef4692e91e5"
+        ],
+        "workCount": 1,
+        "publicationCount": 1,
+        "presentationCount": 0
+      },
+      {
+        "id": "abdus-salam",
+        "label": "Abdus Salam",
+        "name": "Abdus Salam",
+        "workIds": [
+          "publication-bef4692e91e5"
+        ],
+        "workCount": 1,
+        "publicationCount": 1,
+        "presentationCount": 0
+      },
+      {
+        "id": "asim-rizvi",
+        "label": "Asim Rizvi",
+        "name": "Asim Rizvi",
+        "workIds": [
+          "publication-d33312a4fd90"
+        ],
+        "workCount": 1,
+        "publicationCount": 1,
+        "presentationCount": 0
+      },
+      {
+        "id": "rohit-chaudhary",
+        "label": "Rohit Chaudhary",
+        "name": "Rohit Chaudhary",
+        "workIds": [
+          "publication-4fa1f235d825",
+          "publication-d33312a4fd90"
+        ],
+        "workCount": 2,
+        "publicationCount": 2,
+        "presentationCount": 0
+      },
+      {
+        "id": "imrana-naseem",
+        "label": "Imrana Naseem",
+        "name": "Imrana Naseem",
+        "workIds": [
+          "publication-d33312a4fd90"
+        ],
+        "workCount": 1,
+        "publicationCount": 1,
+        "presentationCount": 0
+      },
+      {
+        "id": "kazi-a-medicinal-plants",
+        "label": "A. Kazi",
+        "name": "A. Kazi",
+        "workIds": [
+          "publication-4fa1f235d825"
+        ],
+        "workCount": 1,
+        "publicationCount": 1,
+        "presentationCount": 0
+      },
+      {
+        "id": "ayodeji-okunlola",
+        "label": "Ayodeji Okunlola",
+        "name": "Ayodeji Okunlola",
+        "workIds": [
+          "presentation-c2f71560071b",
+          "presentation-e27f085306ac"
+        ],
+        "workCount": 2,
+        "publicationCount": 0,
+        "presentationCount": 2
+      },
+      {
+        "id": "giovanni-di-lullo",
+        "label": "Giovanni Di Lullo",
+        "name": "Giovanni Di Lullo",
+        "workIds": [
+          "presentation-c2f71560071b",
+          "presentation-e27f085306ac"
+        ],
+        "workCount": 2,
+        "publicationCount": 0,
+        "presentationCount": 2
+      },
+      {
+        "id": "temitayo-giwa",
+        "label": "Temitayo Giwa",
+        "name": "Temitayo Giwa",
+        "workIds": [
+          "presentation-c2f71560071b",
+          "presentation-e27f085306ac"
+        ],
+        "workCount": 2,
+        "publicationCount": 0,
+        "presentationCount": 2
+      },
+      {
+        "id": "karina-anaya",
+        "label": "Karina Anaya",
+        "name": "Karina Anaya",
+        "workIds": [
+          "presentation-c2f71560071b",
+          "presentation-e27f085306ac"
+        ],
+        "workCount": 2,
+        "publicationCount": 0,
+        "presentationCount": 2
+      },
+      {
+        "id": "abayomi-olufemi-oni",
+        "label": "Abayomi Olufemi Oni",
+        "name": "Abayomi Olufemi Oni",
+        "workIds": [
+          "presentation-c2f71560071b",
+          "presentation-e27f085306ac"
+        ],
+        "workCount": 2,
+        "publicationCount": 0,
+        "presentationCount": 2
+      },
+      {
+        "id": "eskinder-gemechu",
+        "label": "Eskinder Gemechu",
+        "name": "Eskinder Gemechu",
+        "workIds": [
+          "presentation-c2f71560071b",
+          "presentation-e27f085306ac"
+        ],
+        "workCount": 2,
+        "publicationCount": 0,
+        "presentationCount": 2
+      },
+      {
+        "id": "tanveer-hassan-mehedi",
+        "label": "Tanveer Hassan Mehedi",
+        "name": "Tanveer Hassan Mehedi",
+        "workIds": [
+          "presentation-c2f71560071b",
+          "presentation-e27f085306ac"
+        ],
+        "workCount": 2,
+        "publicationCount": 0,
+        "presentationCount": 2
+      }
+    ],
+    "edges": [
+      {
+        "source": "abayomi-olufemi-oni",
+        "target": "amit-kumar",
+        "weight": 2
+      },
+      {
+        "source": "abayomi-olufemi-oni",
+        "target": "ayodeji-okunlola",
+        "weight": 2
+      },
+      {
+        "source": "abayomi-olufemi-oni",
+        "target": "eskinder-gemechu",
+        "weight": 2
+      },
+      {
+        "source": "abayomi-olufemi-oni",
+        "target": "giovanni-di-lullo",
+        "weight": 2
+      },
+      {
+        "source": "abayomi-olufemi-oni",
+        "target": "karina-anaya",
+        "weight": 2
+      },
+      {
+        "source": "abayomi-olufemi-oni",
+        "target": "matthew-davis",
+        "weight": 2
+      },
+      {
+        "source": "abayomi-olufemi-oni",
+        "target": "minza-haider",
+        "weight": 2
+      },
+      {
+        "source": "abayomi-olufemi-oni",
+        "target": "tanveer-hassan-mehedi",
+        "weight": 2
+      },
+      {
+        "source": "abayomi-olufemi-oni",
+        "target": "temitayo-giwa",
+        "weight": 2
+      },
+      {
+        "source": "abdus-salam",
+        "target": "jai-prakash",
+        "weight": 1
+      },
+      {
+        "source": "abdus-salam",
+        "target": "licheng-peng",
+        "weight": 1
+      },
+      {
+        "source": "abdus-salam",
+        "target": "minza-haider",
+        "weight": 1
+      },
+      {
+        "source": "abdus-salam",
+        "target": "tariq-mehmood",
+        "weight": 1
+      },
+      {
+        "source": "akash-sharma",
+        "target": "anil-kumar",
+        "weight": 3
+      },
+      {
+        "source": "akash-sharma",
+        "target": "gazala-habib",
+        "weight": 3
+      },
+      {
+        "source": "akash-sharma",
+        "target": "jai-prakash",
+        "weight": 3
+      },
+      {
+        "source": "akash-sharma",
+        "target": "minza-haider",
+        "weight": 3
+      },
+      {
+        "source": "amit-kumar",
+        "target": "ayodeji-okunlola",
+        "weight": 2
+      },
+      {
+        "source": "amit-kumar",
+        "target": "eskinder-gemechu",
+        "weight": 2
+      },
+      {
+        "source": "amit-kumar",
+        "target": "giovanni-di-lullo",
+        "weight": 2
+      },
+      {
+        "source": "amit-kumar",
+        "target": "karina-anaya",
+        "weight": 2
+      },
+      {
+        "source": "amit-kumar",
+        "target": "matthew-davis",
+        "weight": 10
+      },
+      {
+        "source": "amit-kumar",
+        "target": "minza-haider",
+        "weight": 10
+      },
+      {
+        "source": "amit-kumar",
+        "target": "tanveer-hassan-mehedi",
+        "weight": 2
+      },
+      {
+        "source": "amit-kumar",
+        "target": "temitayo-giwa",
+        "weight": 2
+      },
+      {
+        "source": "anil-kumar",
+        "target": "gazala-habib",
+        "weight": 3
+      },
+      {
+        "source": "anil-kumar",
+        "target": "jai-prakash",
+        "weight": 3
+      },
+      {
+        "source": "anil-kumar",
+        "target": "minza-haider",
+        "weight": 3
+      },
+      {
+        "source": "asim-rizvi",
+        "target": "imrana-naseem",
+        "weight": 1
+      },
+      {
+        "source": "asim-rizvi",
+        "target": "minza-haider",
+        "weight": 1
+      },
+      {
+        "source": "asim-rizvi",
+        "target": "rohit-chaudhary",
+        "weight": 1
+      },
+      {
+        "source": "ayodeji-okunlola",
+        "target": "eskinder-gemechu",
+        "weight": 2
+      },
+      {
+        "source": "ayodeji-okunlola",
+        "target": "giovanni-di-lullo",
+        "weight": 2
+      },
+      {
+        "source": "ayodeji-okunlola",
+        "target": "karina-anaya",
+        "weight": 2
+      },
+      {
+        "source": "ayodeji-okunlola",
+        "target": "matthew-davis",
+        "weight": 2
+      },
+      {
+        "source": "ayodeji-okunlola",
+        "target": "minza-haider",
+        "weight": 2
+      },
+      {
+        "source": "ayodeji-okunlola",
+        "target": "tanveer-hassan-mehedi",
+        "weight": 2
+      },
+      {
+        "source": "ayodeji-okunlola",
+        "target": "temitayo-giwa",
+        "weight": 2
+      },
+      {
+        "source": "eskinder-gemechu",
+        "target": "giovanni-di-lullo",
+        "weight": 2
+      },
+      {
+        "source": "eskinder-gemechu",
+        "target": "karina-anaya",
+        "weight": 2
+      },
+      {
+        "source": "eskinder-gemechu",
+        "target": "matthew-davis",
+        "weight": 2
+      },
+      {
+        "source": "eskinder-gemechu",
+        "target": "minza-haider",
+        "weight": 2
+      },
+      {
+        "source": "eskinder-gemechu",
+        "target": "tanveer-hassan-mehedi",
+        "weight": 2
+      },
+      {
+        "source": "eskinder-gemechu",
+        "target": "temitayo-giwa",
+        "weight": 2
+      },
+      {
+        "source": "gazala-habib",
+        "target": "jai-prakash",
+        "weight": 3
+      },
+      {
+        "source": "gazala-habib",
+        "target": "minza-haider",
+        "weight": 3
+      },
+      {
+        "source": "giovanni-di-lullo",
+        "target": "karina-anaya",
+        "weight": 2
+      },
+      {
+        "source": "giovanni-di-lullo",
+        "target": "matthew-davis",
+        "weight": 2
+      },
+      {
+        "source": "giovanni-di-lullo",
+        "target": "minza-haider",
+        "weight": 2
+      },
+      {
+        "source": "giovanni-di-lullo",
+        "target": "tanveer-hassan-mehedi",
+        "weight": 2
+      },
+      {
+        "source": "giovanni-di-lullo",
+        "target": "temitayo-giwa",
+        "weight": 2
+      },
+      {
+        "source": "imrana-naseem",
+        "target": "minza-haider",
+        "weight": 1
+      },
+      {
+        "source": "imrana-naseem",
+        "target": "rohit-chaudhary",
+        "weight": 1
+      },
+      {
+        "source": "jai-prakash",
+        "target": "licheng-peng",
+        "weight": 1
+      },
+      {
+        "source": "jai-prakash",
+        "target": "minza-haider",
+        "weight": 4
+      },
+      {
+        "source": "jai-prakash",
+        "target": "tariq-mehmood",
+        "weight": 1
+      },
+      {
+        "source": "karina-anaya",
+        "target": "matthew-davis",
+        "weight": 2
+      },
+      {
+        "source": "karina-anaya",
+        "target": "minza-haider",
+        "weight": 2
+      },
+      {
+        "source": "karina-anaya",
+        "target": "tanveer-hassan-mehedi",
+        "weight": 2
+      },
+      {
+        "source": "karina-anaya",
+        "target": "temitayo-giwa",
+        "weight": 2
+      },
+      {
+        "source": "kazi-a-medicinal-plants",
+        "target": "minza-haider",
+        "weight": 1
+      },
+      {
+        "source": "kazi-a-medicinal-plants",
+        "target": "rohit-chaudhary",
+        "weight": 1
+      },
+      {
+        "source": "licheng-peng",
+        "target": "minza-haider",
+        "weight": 1
+      },
+      {
+        "source": "licheng-peng",
+        "target": "tariq-mehmood",
+        "weight": 1
+      },
+      {
+        "source": "matthew-davis",
+        "target": "minza-haider",
+        "weight": 10
+      },
+      {
+        "source": "matthew-davis",
+        "target": "tanveer-hassan-mehedi",
+        "weight": 2
+      },
+      {
+        "source": "matthew-davis",
+        "target": "temitayo-giwa",
+        "weight": 2
+      },
+      {
+        "source": "minza-haider",
+        "target": "rohit-chaudhary",
+        "weight": 2
+      },
+      {
+        "source": "minza-haider",
+        "target": "tanveer-hassan-mehedi",
+        "weight": 2
+      },
+      {
+        "source": "minza-haider",
+        "target": "tariq-mehmood",
+        "weight": 1
+      },
+      {
+        "source": "minza-haider",
+        "target": "temitayo-giwa",
+        "weight": 2
+      },
+      {
+        "source": "tanveer-hassan-mehedi",
+        "target": "temitayo-giwa",
+        "weight": 2
+      }
+    ],
+    "works": [
+      {
+        "id": "publication-cb7f89f1115b",
+        "title": "A framework for analyzing the market penetration of low-carbon road vehicles",
+        "kind": "publication",
+        "year": 2025,
+        "url": "https://doi.org/10.1016/j.jclepro.2025.145593",
+        "authorIds": [
+          "minza-haider",
+          "matthew-davis",
+          "amit-kumar"
+        ],
+        "venue": "Journal of Cleaner Production 509, 145593",
+        "types": [
+          "publication"
+        ]
+      },
+      {
+        "id": "publication-0dce6a0cec8b",
+        "title": "Development of a framework to assess the greenhouse gas mitigation potential from the adoption of low-carbon road vehicles in a hydrocarbon-rich region",
+        "kind": "publication",
+        "year": 2024,
+        "url": "https://doi.org/10.1016/j.apenergy.2023.122335",
+        "authorIds": [
+          "minza-haider",
+          "matthew-davis",
+          "amit-kumar"
+        ],
+        "venue": "Applied Energy 358, 122335",
+        "types": [
+          "publication"
+        ]
+      },
+      {
+        "id": "presentation-f3072eab3762",
+        "title": "A strategy assessment to decarbonize road transport in Alberta",
+        "kind": "presentation",
+        "year": 2023,
+        "url": "https://www.hydrogenexpo.com/speakers-2023/2023-technical-course-speakers/minza-haider/",
+        "authorIds": [
+          "minza-haider",
+          "matthew-davis",
+          "amit-kumar"
+        ],
+        "venue": "Canadian Hydrogen Convention",
+        "date": "April 25–27, 2023",
+        "types": [
+          "oral"
+        ]
+      },
+      {
+        "id": "publication-bef4692e91e5",
+        "title": "Neglected atmospheric microplastic pollution in South Asia reflects a wider failure",
+        "kind": "publication",
+        "year": 2023,
+        "url": "https://doi.org/10.1016/j.ecoinf.2022.101949",
+        "authorIds": [
+          "tariq-mehmood",
+          "licheng-peng",
+          "abdus-salam",
+          "jai-prakash",
+          "minza-haider"
+        ],
+        "venue": "Ecological Informatics 73, 101949",
+        "types": [
+          "publication"
+        ]
+      },
+      {
+        "id": "presentation-c464cbc497cb",
+        "title": "Assessment of decarbonizing the road transportation sector using low carbon fuels",
+        "kind": "presentation",
+        "year": 2022,
+        "url": "https://applied-energy.org/icae2022/wp-content/uploads/2022/08/ICAE-2022-Program-Book-V2_2022-08-09.pdf",
+        "authorIds": [
+          "minza-haider",
+          "matthew-davis",
+          "amit-kumar"
+        ],
+        "venue": "International Conference on Applied Energy (ICAE 2022)",
+        "date": "August 8–11, 2022",
+        "types": [
+          "oral"
+        ]
+      },
+      {
+        "id": "presentation-a42dadac2a3c",
+        "title": "Greenhouse gas intensity and share of low-carbon technology vehicles in 2050",
+        "kind": "presentation",
+        "year": 2022,
+        "url": "https://www.hydrogenexpo.com/speakers-2022/2022-technical-course-speakers/minza-haider/",
+        "authorIds": [
+          "minza-haider",
+          "matthew-davis",
+          "amit-kumar"
+        ],
+        "venue": "Canadian Hydrogen Convention",
+        "date": "April 26–28, 2022",
+        "types": [
+          "oral"
+        ]
+      },
+      {
+        "id": "presentation-c2f71560071b",
+        "title": "Identification and assessment of opportunities for hydrogen in Alberta’s economy",
+        "kind": "presentation",
+        "year": 2021,
+        "url": "https://minzahaider.github.io/publications/#conferences-and-presentations",
+        "authorIds": [
+          "matthew-davis",
+          "ayodeji-okunlola",
+          "giovanni-di-lullo",
+          "temitayo-giwa",
+          "karina-anaya",
+          "abayomi-olufemi-oni",
+          "eskinder-gemechu",
+          "minza-haider",
+          "tanveer-hassan-mehedi",
+          "amit-kumar"
+        ],
+        "venue": "ADOE Webinar on Hydrogen for the Government of Alberta",
+        "date": "May 13, 2021",
+        "types": [
+          "oral"
+        ]
+      },
+      {
+        "id": "presentation-e27f085306ac",
+        "title": "Identification and assessment of opportunities for hydrogen in Alberta’s economy",
+        "kind": "presentation",
+        "year": 2021,
+        "url": "https://minzahaider.github.io/publications/#conferences-and-presentations",
+        "authorIds": [
+          "matthew-davis",
+          "ayodeji-okunlola",
+          "giovanni-di-lullo",
+          "temitayo-giwa",
+          "karina-anaya",
+          "abayomi-olufemi-oni",
+          "eskinder-gemechu",
+          "minza-haider",
+          "tanveer-hassan-mehedi",
+          "amit-kumar"
+        ],
+        "venue": "ADOE Industry Webinar on Hydrogen",
+        "date": "May 6, 2021",
+        "types": [
+          "oral"
+        ]
+      },
+      {
+        "id": "presentation-5f6075e1ba5b",
+        "title": "Long-term energy transition in road transportation by 2050: a system-wide cost, market share, and greenhouse gas emission comparison of conventional, battery electric and hydrogen fuel-cell vehicles",
+        "kind": "presentation",
+        "year": 2021,
+        "url": "https://huihongxun.github.io/files/Professional_Activities/ICAE2021-Program-Book.pdf",
+        "authorIds": [
+          "minza-haider",
+          "matthew-davis",
+          "amit-kumar"
+        ],
+        "venue": "International Conference on Applied Energy (ICAE 2021)",
+        "date": "November 29–December 2, 2021",
+        "types": [
+          "oral"
+        ]
+      },
+      {
+        "id": "presentation-9c902ab790d8",
+        "title": "Projections of cost of ownership; GHG intensity; and market share of vehicles in the passenger and freight transportation sectors",
+        "kind": "presentation",
+        "year": 2021,
+        "url": "https://forum.futureenergysystems.ca/index.php/Special:Products#/Activity/5032",
+        "authorIds": [
+          "minza-haider",
+          "matthew-davis",
+          "amit-kumar"
+        ],
+        "venue": "Future Energy Systems Research Symposium",
+        "date": "September 20, 2021",
+        "types": [
+          "oral",
+          "poster"
+        ]
+      },
+      {
+        "id": "presentation-b4af263d7bbe",
+        "title": "The development of data-intensive models for the estimation of GHG intensity, cost and market shares of vehicles in the passenger and freight transportation sectors by 2050",
+        "kind": "presentation",
+        "year": 2021,
+        "url": "https://minzahaider.github.io/publications/#conferences-and-presentations",
+        "authorIds": [
+          "minza-haider",
+          "matthew-davis",
+          "amit-kumar"
+        ],
+        "venue": "NSERC/Cenovus/Alberta Innovates IRC in Energy and Environmental Systems Engineering Workshop",
+        "date": "June 28, 2021",
+        "types": [
+          "oral"
+        ]
+      },
+      {
+        "id": "publication-4fa1f235d825",
+        "title": "A review of medicinal plants used by tribal people of South Gujarat, India",
+        "kind": "publication",
+        "year": 2020,
+        "url": "https://minzahaider.github.io/publications/#other-publications",
+        "authorIds": [
+          "rohit-chaudhary",
+          "kazi-a-medicinal-plants",
+          "minza-haider"
+        ],
+        "venue": "UniMed–Kulliyat, Aligarh Muslim University. ISSN 2249-5703",
+        "types": [
+          "publication"
+        ]
+      },
+      {
+        "id": "publication-d33312a4fd90",
+        "title": "How climate change affects parasites: the case of trematode parasite Clinostomum complanatum and its fish host Trichogaster fasiatus",
+        "kind": "publication",
+        "year": 2020,
+        "url": "https://doi.org/10.1007/s12639-020-01214-8",
+        "authorIds": [
+          "asim-rizvi",
+          "rohit-chaudhary",
+          "minza-haider",
+          "imrana-naseem"
+        ],
+        "venue": "Journal of Parasitic Diseases 44, 476–480",
+        "types": [
+          "publication"
+        ]
+      },
+      {
+        "id": "publication-cd0a212cf445",
+        "title": "On-road emissions of CO, CO2 and NOX from four wheeler and emission estimates for Delhi",
+        "kind": "publication",
+        "year": 2017,
+        "url": "https://doi.org/10.1016/j.jes.2016.01.034",
+        "authorIds": [
+          "jai-prakash",
+          "gazala-habib",
+          "anil-kumar",
+          "akash-sharma",
+          "minza-haider"
+        ],
+        "venue": "Journal of Environmental Sciences 53, 39–47",
+        "types": [
+          "publication"
+        ]
+      },
+      {
+        "id": "presentation-d605bc473dc5",
+        "title": "On Road Emissions Measurement from Diesel, Gasoline and CNG Passenger Cars",
+        "kind": "presentation",
+        "year": 2015,
+        "url": "https://doi.org/10.13140/2.1.5163.5520",
+        "authorIds": [
+          "jai-prakash",
+          "gazala-habib",
+          "anil-kumar",
+          "akash-sharma",
+          "minza-haider"
+        ],
+        "venue": "International Workshop on Assessing the Impact of Aerosols and Changing Climate on Monsoon and Extreme Events",
+        "date": "January 2015",
+        "types": [
+          "oral",
+          "poster"
+        ]
+      },
+      {
+        "id": "presentation-a50f4e227aac",
+        "title": "On Road Emissions Measurement from Diesel, Gasoline and CNG Passenger Cars",
+        "kind": "presentation",
+        "year": 2015,
+        "url": "https://minzahaider.github.io/publications/#conferences-and-presentations",
+        "authorIds": [
+          "jai-prakash",
+          "gazala-habib",
+          "anil-kumar",
+          "akash-sharma",
+          "minza-haider"
+        ],
+        "venue": "Indian Institute of Technology Delhi Open House",
+        "date": "April 18, 2015",
+        "types": [
+          "poster"
+        ]
+      }
+    ]
+  },
+  "stream": {
+    "firstYear": 2016,
+    "lastYear": 2026,
+    "themes": [
+      {
+        "id": "vehicle-emissions",
+        "label": "Road-vehicle emissions",
+        "symbol": "diamond",
+        "paletteKey": "baseline",
+        "opacity": 0.65,
+        "total": 1,
+        "publications": [
+          {
+            "id": "publication-cd0a212cf445",
+            "title": "On-road emissions of CO, CO2 and NOX from four wheeler and emission estimates for Delhi",
+            "kind": "publication",
+            "year": 2017,
+            "url": "https://doi.org/10.1016/j.jes.2016.01.034",
+            "authorIds": [
+              "jai-prakash",
+              "gazala-habib",
+              "anil-kumar",
+              "akash-sharma",
+              "minza-haider"
+            ],
+            "venue": "Journal of Environmental Sciences 53, 39–47",
+            "types": [
+              "publication"
+            ],
+            "themeId": "vehicle-emissions"
+          }
+        ],
+        "shortLabel": "Vehicle emissions",
+        "color": "#0b5d36",
+        "darkColor": "#2a9d63",
+        "key": "vehicle-emissions"
+      },
+      {
+        "id": "atmosphere-climate",
+        "label": "Atmosphere and climate",
+        "symbol": "circle",
+        "paletteKey": "ink",
+        "opacity": 0.55,
+        "total": 2,
+        "publications": [
+          {
+            "id": "publication-d33312a4fd90",
+            "title": "How climate change affects parasites: the case of trematode parasite Clinostomum complanatum and its fish host Trichogaster fasiatus",
+            "kind": "publication",
+            "year": 2020,
+            "url": "https://doi.org/10.1007/s12639-020-01214-8",
+            "authorIds": [
+              "asim-rizvi",
+              "rohit-chaudhary",
+              "minza-haider",
+              "imrana-naseem"
+            ],
+            "venue": "Journal of Parasitic Diseases 44, 476–480",
+            "types": [
+              "publication"
+            ],
+            "themeId": "atmosphere-climate"
+          },
+          {
+            "id": "publication-bef4692e91e5",
+            "title": "Neglected atmospheric microplastic pollution in South Asia reflects a wider failure",
+            "kind": "publication",
+            "year": 2023,
+            "url": "https://doi.org/10.1016/j.ecoinf.2022.101949",
+            "authorIds": [
+              "tariq-mehmood",
+              "licheng-peng",
+              "abdus-salam",
+              "jai-prakash",
+              "minza-haider"
+            ],
+            "venue": "Ecological Informatics 73, 101949",
+            "types": [
+              "publication"
+            ],
+            "themeId": "atmosphere-climate"
+          }
+        ],
+        "shortLabel": "Atmosphere & climate",
+        "color": "#1f8a4f",
+        "darkColor": "#4cc483",
+        "key": "atmosphere-climate"
+      },
+      {
+        "id": "other-collaborations",
+        "label": "Other collaborations",
+        "symbol": "triangle",
+        "paletteKey": "muted",
+        "opacity": 0.35,
+        "total": 1,
+        "publications": [
+          {
+            "id": "publication-4fa1f235d825",
+            "title": "A review of medicinal plants used by tribal people of South Gujarat, India",
+            "kind": "publication",
+            "year": 2020,
+            "url": "https://minzahaider.github.io/publications/#other-publications",
+            "authorIds": [
+              "rohit-chaudhary",
+              "kazi-a-medicinal-plants",
+              "minza-haider"
+            ],
+            "venue": "UniMed–Kulliyat, Aligarh Muslim University. ISSN 2249-5703",
+            "types": [
+              "publication"
+            ],
+            "themeId": "other-collaborations"
+          }
+        ],
+        "shortLabel": "Other collaborations",
+        "color": "#9c9a2a",
+        "darkColor": "#d8d35a",
+        "key": "other-collaborations"
+      },
+      {
+        "id": "transport-energy",
+        "label": "Transport-energy modelling",
+        "symbol": "square",
+        "paletteKey": "accent",
+        "opacity": 0.8,
+        "total": 2,
+        "publications": [
+          {
+            "id": "publication-0dce6a0cec8b",
+            "title": "Development of a framework to assess the greenhouse gas mitigation potential from the adoption of low-carbon road vehicles in a hydrocarbon-rich region",
+            "kind": "publication",
+            "year": 2024,
+            "url": "https://doi.org/10.1016/j.apenergy.2023.122335",
+            "authorIds": [
+              "minza-haider",
+              "matthew-davis",
+              "amit-kumar"
+            ],
+            "venue": "Applied Energy 358, 122335",
+            "types": [
+              "publication"
+            ],
+            "themeId": "transport-energy"
+          },
+          {
+            "id": "publication-cb7f89f1115b",
+            "title": "A framework for analyzing the market penetration of low-carbon road vehicles",
+            "kind": "publication",
+            "year": 2025,
+            "url": "https://doi.org/10.1016/j.jclepro.2025.145593",
+            "authorIds": [
+              "minza-haider",
+              "matthew-davis",
+              "amit-kumar"
+            ],
+            "venue": "Journal of Cleaner Production 509, 145593",
+            "types": [
+              "publication"
+            ],
+            "themeId": "transport-energy"
+          }
+        ],
+        "shortLabel": "Transport modelling",
+        "color": "#c79a12",
+        "darkColor": "#ffdb05",
+        "key": "transport-energy"
+      }
+    ],
+    "raw": [
+      {
+        "year": 2016,
+        "total": 0,
+        "vehicle-emissions": 0,
+        "atmosphere-climate": 0,
+        "transport-energy": 0,
+        "other-collaborations": 0
+      },
+      {
+        "year": 2017,
+        "total": 1,
+        "vehicle-emissions": 1,
+        "atmosphere-climate": 0,
+        "transport-energy": 0,
+        "other-collaborations": 0
+      },
+      {
+        "year": 2018,
+        "total": 0,
+        "vehicle-emissions": 0,
+        "atmosphere-climate": 0,
+        "transport-energy": 0,
+        "other-collaborations": 0
+      },
+      {
+        "year": 2019,
+        "total": 0,
+        "vehicle-emissions": 0,
+        "atmosphere-climate": 0,
+        "transport-energy": 0,
+        "other-collaborations": 0
+      },
+      {
+        "year": 2020,
+        "total": 2,
+        "vehicle-emissions": 0,
+        "atmosphere-climate": 1,
+        "transport-energy": 0,
+        "other-collaborations": 1
+      },
+      {
+        "year": 2021,
+        "total": 0,
+        "vehicle-emissions": 0,
+        "atmosphere-climate": 0,
+        "transport-energy": 0,
+        "other-collaborations": 0
+      },
+      {
+        "year": 2022,
+        "total": 0,
+        "vehicle-emissions": 0,
+        "atmosphere-climate": 0,
+        "transport-energy": 0,
+        "other-collaborations": 0
+      },
+      {
+        "year": 2023,
+        "total": 1,
+        "vehicle-emissions": 0,
+        "atmosphere-climate": 1,
+        "transport-energy": 0,
+        "other-collaborations": 0
+      },
+      {
+        "year": 2024,
+        "total": 1,
+        "vehicle-emissions": 0,
+        "atmosphere-climate": 0,
+        "transport-energy": 1,
+        "other-collaborations": 0
+      },
+      {
+        "year": 2025,
+        "total": 1,
+        "vehicle-emissions": 0,
+        "atmosphere-climate": 0,
+        "transport-energy": 1,
+        "other-collaborations": 0
+      },
+      {
+        "year": 2026,
+        "total": 0,
+        "vehicle-emissions": 0,
+        "atmosphere-climate": 0,
+        "transport-energy": 0,
+        "other-collaborations": 0
+      }
+    ],
+    "smoothed": [
+      {
+        "year": 2016,
+        "vehicle-emissions": 0.4,
+        "atmosphere-climate": 0.15,
+        "other-collaborations": 0.15,
+        "transport-energy": 0.15,
+        "total": 0.8500000000000001
+      },
+      {
+        "year": 2017,
+        "vehicle-emissions": 0.65,
+        "atmosphere-climate": 0.15,
+        "other-collaborations": 0.15,
+        "transport-energy": 0.15,
+        "total": 1.1
+      },
+      {
+        "year": 2018,
+        "vehicle-emissions": 0.4,
+        "atmosphere-climate": 0.15,
+        "other-collaborations": 0.15,
+        "transport-energy": 0.15,
+        "total": 0.8500000000000001
+      },
+      {
+        "year": 2019,
+        "vehicle-emissions": 0.15,
+        "atmosphere-climate": 0.4,
+        "other-collaborations": 0.4,
+        "transport-energy": 0.15,
+        "total": 1.1
+      },
+      {
+        "year": 2020,
+        "vehicle-emissions": 0.15,
+        "atmosphere-climate": 0.65,
+        "other-collaborations": 0.65,
+        "transport-energy": 0.15,
+        "total": 1.6
+      },
+      {
+        "year": 2021,
+        "vehicle-emissions": 0.15,
+        "atmosphere-climate": 0.4,
+        "other-collaborations": 0.4,
+        "transport-energy": 0.15,
+        "total": 1.1
+      },
+      {
+        "year": 2022,
+        "vehicle-emissions": 0.15,
+        "atmosphere-climate": 0.4,
+        "other-collaborations": 0.15,
+        "transport-energy": 0.15,
+        "total": 0.8500000000000001
+      },
+      {
+        "year": 2023,
+        "vehicle-emissions": 0.15,
+        "atmosphere-climate": 0.65,
+        "other-collaborations": 0.15,
+        "transport-energy": 0.4,
+        "total": 1.35
+      },
+      {
+        "year": 2024,
+        "vehicle-emissions": 0.15,
+        "atmosphere-climate": 0.4,
+        "other-collaborations": 0.15,
+        "transport-energy": 0.9,
+        "total": 1.6
+      },
+      {
+        "year": 2025,
+        "vehicle-emissions": 0.15,
+        "atmosphere-climate": 0.15,
+        "other-collaborations": 0.15,
+        "transport-energy": 0.9,
+        "total": 1.35
+      },
+      {
+        "year": 2026,
+        "vehicle-emissions": 0.15,
+        "atmosphere-climate": 0.15,
+        "other-collaborations": 0.15,
+        "transport-energy": 0.4,
+        "total": 0.85
+      }
+    ],
+    "publications": [
+      {
+        "id": "publication-cd0a212cf445",
+        "title": "On-road emissions of CO, CO2 and NOX from four wheeler and emission estimates for Delhi",
+        "kind": "publication",
+        "year": 2017,
+        "url": "https://doi.org/10.1016/j.jes.2016.01.034",
+        "authorIds": [
+          "jai-prakash",
+          "gazala-habib",
+          "anil-kumar",
+          "akash-sharma",
+          "minza-haider"
+        ],
+        "venue": "Journal of Environmental Sciences 53, 39–47",
+        "types": [
+          "publication"
+        ],
+        "themeId": "vehicle-emissions"
+      },
+      {
+        "id": "publication-4fa1f235d825",
+        "title": "A review of medicinal plants used by tribal people of South Gujarat, India",
+        "kind": "publication",
+        "year": 2020,
+        "url": "https://minzahaider.github.io/publications/#other-publications",
+        "authorIds": [
+          "rohit-chaudhary",
+          "kazi-a-medicinal-plants",
+          "minza-haider"
+        ],
+        "venue": "UniMed–Kulliyat, Aligarh Muslim University. ISSN 2249-5703",
+        "types": [
+          "publication"
+        ],
+        "themeId": "other-collaborations"
+      },
+      {
+        "id": "publication-d33312a4fd90",
+        "title": "How climate change affects parasites: the case of trematode parasite Clinostomum complanatum and its fish host Trichogaster fasiatus",
+        "kind": "publication",
+        "year": 2020,
+        "url": "https://doi.org/10.1007/s12639-020-01214-8",
+        "authorIds": [
+          "asim-rizvi",
+          "rohit-chaudhary",
+          "minza-haider",
+          "imrana-naseem"
+        ],
+        "venue": "Journal of Parasitic Diseases 44, 476–480",
+        "types": [
+          "publication"
+        ],
+        "themeId": "atmosphere-climate"
+      },
+      {
+        "id": "publication-bef4692e91e5",
+        "title": "Neglected atmospheric microplastic pollution in South Asia reflects a wider failure",
+        "kind": "publication",
+        "year": 2023,
+        "url": "https://doi.org/10.1016/j.ecoinf.2022.101949",
+        "authorIds": [
+          "tariq-mehmood",
+          "licheng-peng",
+          "abdus-salam",
+          "jai-prakash",
+          "minza-haider"
+        ],
+        "venue": "Ecological Informatics 73, 101949",
+        "types": [
+          "publication"
+        ],
+        "themeId": "atmosphere-climate"
+      },
+      {
+        "id": "publication-0dce6a0cec8b",
+        "title": "Development of a framework to assess the greenhouse gas mitigation potential from the adoption of low-carbon road vehicles in a hydrocarbon-rich region",
+        "kind": "publication",
+        "year": 2024,
+        "url": "https://doi.org/10.1016/j.apenergy.2023.122335",
+        "authorIds": [
+          "minza-haider",
+          "matthew-davis",
+          "amit-kumar"
+        ],
+        "venue": "Applied Energy 358, 122335",
+        "types": [
+          "publication"
+        ],
+        "themeId": "transport-energy"
+      },
+      {
+        "id": "publication-cb7f89f1115b",
+        "title": "A framework for analyzing the market penetration of low-carbon road vehicles",
+        "kind": "publication",
+        "year": 2025,
+        "url": "https://doi.org/10.1016/j.jclepro.2025.145593",
+        "authorIds": [
+          "minza-haider",
+          "matthew-davis",
+          "amit-kumar"
+        ],
+        "venue": "Journal of Cleaner Production 509, 145593",
+        "types": [
+          "publication"
+        ],
+        "themeId": "transport-energy"
+      }
+    ],
+    "totalPublications": 6,
+    "method": {
+      "name": "Smoothed theme layout",
+      "weights": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "visualFloor": 0.15,
+      "offset": "D3 stackOffsetWiggle",
+      "curve": "D3 curveBasis",
+      "endpointHandling": "Repeat the endpoint year",
+      "rawMetric": "Annual number of the six listed publications",
+      "layoutMetric": "Smoothed annual count plus a fixed visual floor",
+      "note": "Ribbon widths use a three-year weighted average (25% previous, 50% current, 25% next year) plus a fixed 0.15 visual minimum. Widths are a smoothed layout, not raw counts or research duration. Details retain the exact annual counts, including zero years."
+    }
+  }
+}

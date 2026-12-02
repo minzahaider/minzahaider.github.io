@@ -11,6 +11,8 @@ permalink: /research/
 My research examines how energy technologies, infrastructure and policy shape energy use, emissions and costs. I combine model and framework development with experimental measurements and observational data analysis. The areas below connect my current work on energy-system transitions with earlier research on combustion, vehicle emissions, atmospheric aerosols and climate impacts on ecological systems.
 {: .page-lead}
 
+{% include research-visuals.html %}
+
 <nav markdown="0" class="area-overview" aria-label="Research areas">
   <a class="area-link" href="#model-framework-development">
     <span class="area-link-title">Model and Framework Development</span>

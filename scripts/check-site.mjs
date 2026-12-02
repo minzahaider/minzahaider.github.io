@@ -58,6 +58,23 @@ for (const title of ['Neglected atmospheric microplastic pollution', 'How climat
   if (!publications.includes(title)) problems.push(`Missing coauthored publication: ${title}`);
 }
 const research = fs.readFileSync(path.join(root, 'research/index.html'), 'utf8');
+for (const heading of ['How my research has evolved', 'Who I work with']) {
+  if (!research.includes(heading)) problems.push(`Research missing visualization: ${heading}`);
+}
+for (const [id, expected] of [['network-data',21], ['stream-data',6]]) {
+  const embedded = research.match(new RegExp(`<script[^>]*id="${id}"[^>]*>([\\s\\S]*?)<\\/script>`));
+  if (!embedded) { problems.push(`Missing graph data: ${id}`); continue; }
+  try {
+    const data = JSON.parse(embedded[1]);
+    if (id === 'network-data' && (data.nodes.length !== expected || data.edges.length !== 72 || data.works.length !== 16)) problems.push('Research network counts changed');
+    if (id === 'stream-data' && (data.totalPublications !== expected || data.raw.reduce((sum,row)=>sum+row.total,0) !== 6)) problems.push('Research publication stream counts changed');
+  } catch (error) { problems.push(`Invalid graph JSON: ${id}: ${error.message}`); }
+}
+if ((research.match(/class="nw-node\b/g)||[]).length !== 21) problems.push('Research static network preview did not render');
+if ((research.match(/class="layer stream-layer\b/g)||[]).length !== 4) problems.push('Research static stream preview did not render');
+for (const asset of ['d3.v7.min.js','research-visuals.js','research-visuals.css']) {
+  if (!research.includes(`/assets/research-visuals/${asset}`)) problems.push(`Research missing visualization asset: ${asset}`);
+}
 const figureCaptions = [...research.matchAll(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/g)];
 if (figureCaptions.length !== 5) problems.push(`Expected five complete research figure captions, found ${figureCaptions.length}`);
 for (const [index, caption] of figureCaptions.entries()) {
