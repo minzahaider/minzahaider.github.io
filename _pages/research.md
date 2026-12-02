@@ -21,6 +21,14 @@ I develop models and analytical frameworks that connect activity, technology per
 My current PhD research is defining a methodology for incorporating AI and machine-learning approaches into transport-energy modelling. This begins with reviewing existing methods and identifying influential parameters and gaps in how they are represented. A direct air capture modelling methodology is also under development, focusing on technology characteristics, energy requirements, costs and deployment uncertainty.
 
 
+
+<figure class="research-figure research-published-figure">
+<a href="{{ '/assets/research-published/model-framework-2025-fig1.webp' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size published figure">
+<img src="{{ '/assets/research-published/model-framework-2025-fig1.webp' | relative_url }}" width="1835" height="1084" alt="Published framework linking vehicle costs, stock and activity with policy scenarios and vehicle market-share modelling." loading="lazy">
+</a>
+<figcaption>Vehicle market-share modelling framework. Figure 1 from <a href="https://doi.org/10.1016/j.jclepro.2025.145593">Haider, Davis and Kumar (2025), <em>Journal of Cleaner Production</em></a>. <a href="{{ '/assets/research-published/model-framework-2025-fig1.webp' | relative_url }}" target="_blank" rel="noopener noreferrer">View full size</a>.</figcaption>
+</figure>
+
 </div>
 </section>
 
@@ -37,6 +45,14 @@ I investigate how changes in technology, efficiency and demand affect energy use
 
 Scenario analysis connects these physical relationships with policy assumptions and technology costs. Applications include electricity load shapes for battery-electric vehicles and heat pumps, industrial efficiency pathways, and the implications of alternative fuel supplies. Sensitivity analysis and financial appraisal help assess how conclusions depend on uncertain costs, performance and deployment assumptions.
 
+
+
+<figure class="research-figure research-published-figure">
+<a href="{{ '/assets/research-published/energy-framework-2024-fig1.webp' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size published figure">
+<img src="{{ '/assets/research-published/energy-framework-2024-fig1.webp' | relative_url }}" width="1028" height="1284" alt="Published integrated framework connecting road transport with natural gas, electricity, gasoline and diesel, and hydrogen supply modules." loading="lazy">
+</a>
+<figcaption>Published transport–energy framework connecting road transport with fuel and electricity supply. Figure 1 from <a href="https://doi.org/10.1016/j.apenergy.2023.122335">Haider, Davis and Kumar (2024), <em>Applied Energy</em></a>. <a href="{{ '/assets/research-published/energy-framework-2024-fig1.webp' | relative_url }}" target="_blank" rel="noopener noreferrer">View full size</a>.</figcaption>
+</figure>
 
 </div>
 
@@ -67,6 +83,14 @@ My first-author studies develop frameworks for assessing [vehicle market penetra
 
 
 <p class="research-links"><a class="publication-action publication-action-primary" href="https://doi.org/10.1016/j.jclepro.2025.145593">Market penetration paper · 2025</a><a class="publication-action" href="https://doi.org/10.1016/j.apenergy.2023.122335">GHG mitigation paper · 2024</a></p>
+
+
+<figure class="research-figure research-published-figure">
+<a href="{{ '/assets/research-published/transport-adoption-2025-fig6.webp' | relative_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size published figure">
+<img src="{{ '/assets/research-published/transport-adoption-2025-fig6.webp' | relative_url }}" width="1835" height="939" alt="Published nine-panel figure comparing passenger, bus and freight vehicle market shares from 2020 to 2050 under three ZEV policy scenarios in Alberta." loading="lazy">
+</a>
+<figcaption>Modelled passenger, bus and freight market shares in Alberta under three ZEV policy scenarios, 2020–2050. Figure 6 from <a href="https://doi.org/10.1016/j.jclepro.2025.145593">Haider, Davis and Kumar (2025), <em>Journal of Cleaner Production</em></a>. <a href="{{ '/assets/research-published/transport-adoption-2025-fig6.webp' | relative_url }}" target="_blank" rel="noopener noreferrer">View full size</a>.</figcaption>
+</figure>
 
 </div>
 
