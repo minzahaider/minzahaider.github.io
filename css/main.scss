@@ -47,9 +47,17 @@ a:focus-visible, button:focus-visible { outline: 2px solid #158cba; outline-offs
 .profile-links a { display: inline-flex; flex: 0 0 auto; width: 34px; height: 40px; justify-content: center; align-items: center; font-size: 28px; line-height: 1; }
 .profile-links a:hover { text-decoration: none; }
 #newsid .well ul { padding-left: 20px; margin-top: 11px; }
-#newsid .media-panel h2 { font-size: 20px; margin: 0 0 11px; }
-.media-item + .media-item { margin-top: 20px; }
-.media-item h3 { font-size: 16px; line-height: inherit; font-weight: 700; margin: 0 0 11px; }
+.media-carousel { margin: 20px 0 30px; }
+.media-slide-figure { margin: 0; }
+.media-slide-image { display: block; width: 100%; height: 360px !important; object-fit: contain; background: #fafafa; }
+.media-carousel figcaption { padding: 14px 0 0; }
+.media-carousel figcaption h3 { font-size: 20px; line-height: 1.2; margin: 0 0 11px; }
+.media-carousel .media-credit { color: #777; font-size: 14px; }
+.media-carousel .carousel-control { top: 0; bottom: auto; height: 360px; width: 12%; padding: 0; border: 0; background-color: transparent; color: #fff; opacity: 0.8; cursor: pointer; }
+.media-carousel .carousel-control:hover, .media-carousel .carousel-control:focus { opacity: 1; }
+.media-carousel .carousel-control .fa { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); font-size: 28px; }
+.media-carousel .carousel-control.left { border-radius: 4px 0 0 4px; }
+.media-carousel .carousel-control.right { border-radius: 0 4px 4px 0; }
 
 /* The same two-column wells used for Allan Lab's publication blocks. */
 .publication-title { font-size: 16px; line-height: inherit; font-weight: 700; margin: 0 0 11px; }
@@ -77,4 +85,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #158cba; outline-offs
 }
 @media (max-width: 767px) {
   #newsid { margin-top: 22px; }
+  .media-slide-image { height: 300px !important; }
+  .media-carousel .carousel-control { height: 300px; }
 }
+@media (prefers-reduced-motion: reduce) { .carousel-inner > .item { transition: none; } }

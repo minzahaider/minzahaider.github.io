@@ -58,19 +58,6 @@
 {% endfor %}
 </div>
 
-{% if site.data.media.size > 0 %}
-<section class="well media-panel" aria-labelledby="media-engagement-heading">
-<h2 id="media-engagement-heading">Media engagement</h2>
-{% for item in site.data.media %}
-<article class="media-item">
-  <h3>{{ item.title | escape }}</h3>
-  <p>{{ item.outlet | escape }}</p>
-  <p>{% for link in item.links %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
-</article>
-{% endfor %}
-</section>
-{% endif %}
-
 {% if site.data.news.size > 0 %}
 <div class="well">
 <h4>News</h4>
