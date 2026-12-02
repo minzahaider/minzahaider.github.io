@@ -7,7 +7,7 @@ permalink: /publications/
 
 # Publications
 
-At the end of this page, you can find the [full list of publications](#full-list-of-publications).
+Find the [full list of publications](#full-list-of-publications) below.
 
 <div class="row publication-highlights">
 {% for paper in site.data.publist %}{% if paper.highlight %}
@@ -22,6 +22,18 @@ At the end of this page, you can find the [full list of publications](#full-list
 </div>
 </div>
 {% endif %}{% endfor %}
+</div>
+
+## Full list of publications
+
+<div class="publication-list">
+{% for paper in site.data.publist %}
+<p class="publication-entry">
+  <strong>{{ paper.title | escape }}</strong><br>
+  <em>{{ paper.authors }}</em><br>
+  {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">{{ paper.display | escape }} ({{ paper.year }})</a>{% else %}{{ paper.display | escape }} ({{ paper.year }}){% endif %}
+</p>
+{% endfor %}
 </div>
 
 ## Conferences and presentations
@@ -71,17 +83,5 @@ An asterisk (*) identifies the presenter or presenters.
 Co-inventor of the modelling framework developed for Quebec’s Ministry of Energy and Natural Resources (MERN). The framework combines transport technology adoption with energy and emissions modelling to assess policy scenarios through 2050. Contributions include model development, a transportation training manual, and workshops for government stakeholders.
 
 
-
-## Full list of publications
-
-<div class="publication-list">
-{% for paper in site.data.publist %}
-<p class="publication-entry">
-  <strong>{{ paper.title | escape }}</strong><br>
-  <em>{{ paper.authors }}</em><br>
-  {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">{{ paper.display | escape }} ({{ paper.year }})</a>{% else %}{{ paper.display | escape }} ({{ paper.year }}){% endif %}
-</p>
-{% endfor %}
-</div>
 
 [Research]({{ '/research/' | relative_url }}) · [Teaching]({{ '/teaching/' | relative_url }}) · [Academic service]({{ '/academic-service/' | relative_url }}) · [Consulting]({{ '/consulting/' | relative_url }})
