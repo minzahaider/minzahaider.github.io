@@ -20,10 +20,6 @@ I develop models and analytical frameworks that connect activity, technology per
 
 My current PhD research is defining a methodology for incorporating AI and machine-learning approaches into transport-energy modelling. This begins with reviewing existing methods and identifying influential parameters and gaps in how they are represented. A direct air capture modelling methodology is also under development, focusing on technology characteristics, energy requirements, costs and deployment uncertainty.
 
-<figure class="research-figure">
-<picture><source media="(max-width: 600px)" srcset="{{ '/assets/research/model-framework-mobile.svg' | relative_url }}"><img src="{{ '/assets/research/model-framework.svg' | relative_url }}" width="800" height="420" alt="Conceptual workflow connecting system boundaries and evidence, model development, scenario assessment, and validation." loading="lazy"></picture>
-<figcaption>Conceptual overview of model and framework development, from defining the problem to assessing scenarios and checking model behaviour.</figcaption>
-</figure>
 
 </div>
 </section>
@@ -41,10 +37,6 @@ I investigate how changes in technology, efficiency and demand affect energy use
 
 Scenario analysis connects these physical relationships with policy assumptions and technology costs. Applications include electricity load shapes for battery-electric vehicles and heat pumps, industrial efficiency pathways, and the implications of alternative fuel supplies. Sensitivity analysis and financial appraisal help assess how conclusions depend on uncertain costs, performance and deployment assumptions.
 
-<figure class="research-figure">
-<picture><source media="(max-width: 600px)" srcset="{{ '/assets/research/energy-systems-mobile.svg' | relative_url }}"><img src="{{ '/assets/research/energy-systems.svg' | relative_url }}" width="800" height="420" alt="Energy-system schematic linking electricity and fuels with technology and end-use demand, useful energy, and conversion losses." loading="lazy"></picture>
-<figcaption>Conceptual energy-accounting structure linking supply and end-use technologies to useful energy and losses. Connections indicate relationships, not quantities.</figcaption>
-</figure>
 
 </div>
 
@@ -56,10 +48,6 @@ My experimental work examines how the design and operation of combustion systems
 
 Earlier gasifier-cookstove research involved measuring real-time gaseous and particulate emissions and developing emission factors. Together, these studies provide an experimental foundation for assessing energy-conversion technologies: defining operating conditions, collecting measurements, checking energy and emissions performance, and evaluating the effects of design or operational changes.
 
-<figure class="research-figure">
-<picture><source media="(max-width: 600px)" srcset="{{ '/assets/research/experimental-energy-mobile.svg' | relative_url }}"><img src="{{ '/assets/research/experimental-energy.svg' | relative_url }}" width="800" height="420" alt="Experimental research workflow for pottery kilns and gasifier cookstoves, connecting design and operating conditions, measurements, and performance assessment." loading="lazy"></picture>
-<figcaption>Conceptual workflow for the kiln and cookstove studies, connecting physical systems, experimental measurements and performance assessment.</figcaption>
-</figure>
 
 </div>
 </section>
@@ -77,10 +65,6 @@ I study how vehicle technologies, energy supply, infrastructure and policy inter
 
 My first-author studies develop frameworks for assessing [vehicle market penetration](https://doi.org/10.1016/j.jclepro.2025.145593) and [greenhouse gas mitigation potential](https://doi.org/10.1016/j.apenergy.2023.122335). They compare carbon pricing, purchase incentives and zero-emission vehicle sales mandates through scenario analysis. Related research extends across road, rail, air and marine transport and examines biofuel and biomass-feedstock demand in relation to Clean Fuel Standard targets. This includes supply constraints and life-cycle energy and emissions parameters for bioethanol, biodiesel and renewable diesel.
 
-<figure class="research-figure">
-<picture><source media="(max-width: 600px)" srcset="{{ '/assets/research/transport-transitions-mobile.svg' | relative_url }}"><img src="{{ '/assets/research/transport-transitions.svg' | relative_url }}" width="800" height="520" alt="Conceptual transport framework connecting policy and costs, vehicle adoption and fleet turnover, fuel and infrastructure requirements, and energy, emissions and cost outcomes." loading="lazy"></picture>
-<figcaption>Conceptual overview of the relationships examined in my transport-transition research. Based on the scope of the 2024 and 2025 framework studies.</figcaption>
-</figure>
 
 <p class="research-links"><a class="publication-action publication-action-primary" href="https://doi.org/10.1016/j.jclepro.2025.145593">Market penetration paper · 2025</a><a class="publication-action" href="https://doi.org/10.1016/j.apenergy.2023.122335">GHG mitigation paper · 2024</a></p>
 
@@ -94,10 +78,6 @@ My earlier transport research connects on-road measurements with estimates of em
 
 A related strand investigated modal emissions from light-duty vehicles and how short-term engine operating history affects emissions. These studies connect observed vehicle behaviour with emission factors and fleet-level estimates, providing an empirical basis for evaluating transport-related air pollution. The [2017 on-road emissions paper](https://doi.org/10.1016/j.jes.2016.01.034) reports measurements of carbon monoxide, carbon dioxide and nitrogen oxides and their application to emission estimates for Delhi.
 
-<figure class="research-figure">
-<picture><source media="(max-width: 600px)" srcset="{{ '/assets/research/vehicle-emissions-mobile.svg' | relative_url }}"><img src="{{ '/assets/research/vehicle-emissions.svg' | relative_url }}" width="800" height="470" alt="Conceptual diagram showing exhaust measurements and vehicle-activity estimates feeding emission-factor and transport-inventory development." loading="lazy"></picture>
-<figcaption>Conceptual overview of how vehicle measurements, emission factors and activity estimates contribute to an emission inventory.</figcaption>
-</figure>
 
 <p class="research-links"><a class="publication-action publication-action-primary" href="https://doi.org/10.1016/j.jes.2016.01.034">On-road emissions paper · 2017</a></p>
 
@@ -115,10 +95,6 @@ My atmospheric research investigated relationships between aerosols, cloud prope
 
 This work used observational data analysis to examine how aerosol conditions relate to cloud and atmospheric properties. It complements my emissions research by extending the focus from pollutant sources to their relationships with the wider atmosphere. The distinction between observed associations and causal mechanisms is important when interpreting these relationships and considering their relevance to climate research.
 
-<figure class="research-figure">
-<picture><source media="(max-width: 600px)" srcset="{{ '/assets/research/aerosol-cloud-precipitation-mobile.svg' | relative_url }}"><img src="{{ '/assets/research/aerosol-cloud-precipitation.svg' | relative_url }}" width="800" height="420" alt="Conceptual view of remote-sensing analysis comparing aerosol absorption, cloud properties, and precipitation and surface temperature." loading="lazy"></picture>
-<figcaption>Conceptual overview of the remote-sensing variables examined together. The diagram represents observational relationships, not a demonstrated causal chain.</figcaption>
-</figure>
 
 </div>
 </section>
