@@ -11,7 +11,7 @@ permalink: /about/
 {% for member in site.data.pi %}
 
 <div class="row">
-  {% if member.photo %}<img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="30%" style="float: left" alt="{{ member.name }}" />{% endif %}
+  {% if member.photo %}<img src="{{ member.photo | relative_url }}" class="img-responsive" width="30%" style="float: left" alt="{{ member.name | escape }}" />{% endif %}
   <h3>{{ member.name }}</h3>
   <i style="font-size:20px">{{ member.info }}</i><br>
 

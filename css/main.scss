@@ -91,7 +91,9 @@ img { max-width: 100%; }
   padding: 6px 12px; margin: 0 0 20px; border-radius: 999px;
   font-size: 14px; font-weight: 700; line-height: 1.5; letter-spacing: .08em; text-transform: uppercase;
 }
-.home-intro h1 { font-size: 3.6rem; }
+.home-intro h1 { font-size: 3.6rem; margin-bottom: 12px; }
+.home-intro .home-role { font-size: 21px; font-weight: 600; line-height: 1.4; color: var(--ink); margin: 0 0 6px; }
+.home-intro .home-affiliation { font-size: 17px; line-height: 1.5; color: var(--muted); margin-bottom: 26px; }
 .home-intro .page-lead { font-size: 21px; margin-bottom: 24px; }
 .home-intro > p:not(.page-lead):not(.eyebrow) { max-width: 65ch; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 28px 0 36px; }
@@ -114,18 +116,16 @@ img { max-width: 100%; }
   background: var(--accent-dark); border-color: var(--accent-dark); color: #fff;
 }
 .well { border-color: var(--border); border-radius: var(--radius); box-shadow: none; }
-.profile-panel { padding: 30px; background: var(--surface); margin: 0 0 24px; }
-.profile-heading { text-align: left; }
-.profile-heading h2 { font-size: 28px; margin: 0 0 10px; }
-.profile-heading p { font-size: 16px; line-height: 1.6; margin-bottom: 18px; }
-.profile-links { display: flex; flex-wrap: nowrap; gap: 8px; margin: 18px 0 24px; }
+.profile-panel { padding: 0 28px 24px; margin: 0 0 24px; }
+.profile-portrait { display: block; width: 260px; max-width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 50%; margin: 0 auto 24px; border: 4px solid #fff; box-shadow: 0 0 0 1px var(--border); }
+.profile-links { display: flex; flex-wrap: nowrap; justify-content: center; gap: 8px; margin: 18px 0 24px; }
 .profile-links a {
   display: inline-flex; flex: 0 0 auto; width: 42px; height: 44px; justify-content: center; align-items: center;
   border: 1px solid #c8d9cc; border-radius: 12px; background: #fff; font-size: 24px; line-height: 1; text-decoration: none;
 }
 .profile-links a:hover { background: var(--accent-soft); }
-.education-list { padding-left: 18px; margin: 0; font-size: 15px; line-height: 1.6; }
-.education-list li + li { margin-top: 12px; }
+.education-list { list-style: none; padding: 0; margin: 0; font-size: 14px; line-height: 1.5; text-align: center; color: var(--muted); }
+.education-list li + li { margin-top: 8px; }
 .research-interests-panel { padding: 28px; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; }
 .research-interests-panel h2 { font-size: 25px; margin: 0 0 20px; }
 .research-keywords { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
