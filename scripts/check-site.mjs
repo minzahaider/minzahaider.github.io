@@ -48,7 +48,7 @@ for (const title of ['Neglected atmospheric microplastic pollution', 'How climat
 }
 const research = fs.readFileSync(path.join(root, 'research/index.html'), 'utf8');
 const figureCaptions = [...research.matchAll(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/g)];
-if (figureCaptions.length !== 4) problems.push(`Expected four complete research figure captions, found ${figureCaptions.length}`);
+if (figureCaptions.length !== 5) problems.push(`Expected five complete research figure captions, found ${figureCaptions.length}`);
 for (const [index, caption] of figureCaptions.entries()) {
   if (/&lt;\/?(?:figure|figcaption|a|p)\b/.test(caption[1])) problems.push(`Research figure ${index + 1}: visible HTML in caption`);
   if (!caption[1].includes('Read paper') || !caption[1].includes('View full size')) problems.push(`Research figure ${index + 1}: missing paper or full-size link`);
