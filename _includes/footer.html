@@ -5,7 +5,7 @@
 	  <div class="row">
 		<div class="col-sm-4">
 			
-            <p>&copy 2020 {{site.title | escape }} </p>
+            <p>&copy; {{ site.time | date: '%Y' }} {{site.title | escape }} </p>
 
               <p>{{ site.affiliation }}</p>
 
@@ -28,4 +28,4 @@
 </div>
 
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-<script src="{{ site.url }}{{ site.baseurl }}/js/bootstrap.min.js"></script>
+<script src="{{ site.baseurl }}/js/bootstrap.min.js"></script>

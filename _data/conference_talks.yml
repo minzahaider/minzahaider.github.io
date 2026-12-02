@@ -1,54 +1,34 @@
-- authors: S. H. Bryngelson and T. Colonius
-  title: A fast-integration-based model for polydisperse bubble cloud dynamics and their two-way-flow coupling
-  conf: Journal of the Acoustical Society of America
-  year: 2020
+- title: A strategy assessment to decarbonize road transport in Alberta
+  conf: Canadian Hydrogen Convention
+  location: Edmonton, Canada
+  year: 2023
+  url: https://www.hydrogenexpo.com/speakers-2023/2023-technical-course-speakers/minza-haider/
 
-- authors: S. H. Bryngelson and T. Colonius
-  title: "Annular and spiral bubble nets: A simulation-focused analysis of humpback whale feeding strategies"
-  conf: Journal of the Acoustical Society of America, 146(4) 2771
-  year: 2019
+- title: Assessment of decarbonizing the road transportation sector using low carbon fuels
+  conf: International Conference on Applied Energy
+  location: Germany
+  year: 2022
+  url: https://applied-energy.org/icae2022/wp-content/uploads/2022/08/ICAE-2022-Program-Book-V2_2022-08-09.pdf
 
-- authors: S. H. Bryngelson, A. Charalampopoulos, T. P. Sapsis, T. Colonius
-  title: Neural-network-augmented Gaussian moment method for the statistics of cavitating bubble populations
-  conf: Americal Physical Society
-  year: 2019
+- title: Greenhouse gas intensity and share of low-carbon technology vehicles in 2050
+  conf: Canadian Hydrogen Convention
+  location: Edmonton, Canada
+  year: 2022
+  url: https://www.hydrogenexpo.com/speakers-2022/2022-technical-course-speakers/minza-haider/
 
-- authors: T. Trummler, K. Schmidmayer, S. H. Bryngelson, T. Colonius
-  title: Simulations of a collapsing gas bubble above a crevice
-  conf: SoCal Fluids XIII
-  year: 2019
+- title: Long-term energy transition in road transportation by 2050
+  conf: International Conference on Applied Energy
+  location: Thailand
+  year: 2021
+  url: https://huihongxun.github.io/files/Professional_Activities/ICAE2021-Program-Book.pdf
 
-- authors: S. H. Bryngelson and T. Colonius
-  title: Simulations and acoustics of humpback whale bubble-net feeding
-  conf: SoCal Fluids XIII
-  year: 2019
+- title: Projections of cost of ownership, GHG intensity, and market share of vehicles
+  conf: Future Energy Systems Research Symposium
+  location: Edmonton, Canada
+  year: 2021
+  url: "https://forum.futureenergysystems.ca/index.php/Special:Products#/Activity/5032"
 
-- authors: S. H. Bryngelson and T. Colonius
-  title: Modeling approaches for bubbly, cavitating flows
-  conf: Americal Physical Society
-  year: 2018
-
-- authors: S. H. Bryngelson and J. B. Freund
-  title: Floquet stability of tank-treading and tumbling capsules in viscous shear flow
-  conf: Americal Physical Society
-  year: 2017
-
-- authors: S. H. Bryngelson and J. B. Freund
-  title:  Stability of flowing red blood cell trains
-  conf: Blood Flow (Paris, France)
-  year: 2017
-
-- authors: S. H. Bryngelson and J. B. Freund
-  title: Global stability of fully coupled capsule flow systems
-  conf: SIAM Computational Science and Engineering
-  year: 2017
-
-- authors: S. H. Bryngelson and J. B. Freund
-  title: Stability and transition to chaos of regular capsule trains
-  conf: Americal Physical Society
-  year: 2016
-
-- authors: S. H. Bryngelson and J. B. Freund
-  title: Buckling and its effect on the confined flow of a capsule suspension
-  conf: Americal Physical Society
-  year: 2015
+- title: The development of data-intensive models for GHG analysis
+  conf: NSERC/Cenovus/Alberta Innovates Workshop
+  location: Edmonton, Canada
+  year: 2021
