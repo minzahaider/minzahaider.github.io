@@ -1,113 +1,31 @@
-<div class="well">
-
 {% for member in site.data.pi %}
-<div class="row">
-  {% if member.photo %}<a href="{{ site.baseurl }}/about/"><img src="{{ site.baseurl }}/images/teampic/{{ member.photo }}" alt="{{ member.name }}" class="img-responsive" width="60%" style="block:inline; margin-left:auto; margin-right:auto;" /></a>{% endif %}
-  <div class="profile-heading"><h2>{{ member.name }}</h2>
-   {% if member.info %}<p>{{ member.info }}</p>{% endif %}
-   <nav class="profile-links" aria-label="Profile links">
-   {% if member.email %}<a href="mailto:{{ member.email }}" aria-label="Email" title="Email"><i class="fa fa-envelope-square" aria-hidden="true"></i></a>{% endif %}
-   {% if member.resume %}<a href="{{ site.resume_url }}" aria-label="Résumé" title="Résumé" target="_blank" rel="noopener noreferrer"><i class="fa fa-file-text-o" aria-hidden="true"></i></a>{% endif %}
-   {% if member.linkedin %}<a href="{{ member.linkedin }}" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a>{% endif %}
-   {% if member.github %}<a href="{{ member.github }}" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa fa-github-square" aria-hidden="true"></i></a>{% endif %}
-   {% if member.researchgate %}<a href="{{ member.researchgate }}" aria-label="ResearchGate" title="ResearchGate" target="_blank" rel="noopener noreferrer"><i class="ai ai-researchgate-square" aria-hidden="true"></i></a>{% endif %}
-   </nav>
+<section markdown="0" class="well profile-panel" aria-labelledby="profile-name-{{ forloop.index }}">
+  <div class="profile-heading">
+    <h2 id="profile-name-{{ forloop.index }}">{{ member.name | escape }}</h2>
+    {% if member.info %}<p>{{ member.info | escape }}</p>{% endif %}
   </div>
-  <ul style="overflow: hidden">
-  {% if member.number_educ == 1 %}
-  <li> {{ member.education1short }} </li>
-  {% endif %}
-
-  {% if member.number_educ == 2 %}
-  <li> {{ member.education1short }} </li>
-  <li> {{ member.education2short }} </li>
-  {% endif %}
-
-  {% if member.number_educ == 3 %}
-  <li> {{ member.education1short }} </li>
-  <li> {{ member.education2short }} </li>
-  <li> {{ member.education3short }} </li>
-  {% endif %}
-
-  {% if member.number_educ == 4 %}
-  <li> {{ member.education1short }} </li>
-  <li> {{ member.education2short }} </li>
-  <li> {{ member.education3short }} </li>
-  <li> {{ member.education4short }} </li>
-  {% endif %}
-
-  {% if member.number_educ == 5 %}
-  <li> {{ member.education1short }} </li>
-  <li> {{ member.education2short }} </li>
-  <li> {{ member.education3short }} </li>
-  <li> {{ member.education4short }} </li>
-  <li> {{ member.education5short }} </li>
-  {% endif %}
-
-  {% if member.number_educ == 6 %}
-  <li> {{ member.education1short }} </li>
-  <li> {{ member.education2short }} </li>
-  <li> {{ member.education3short }} </li>
-  <li> {{ member.education4short }} </li>
-  <!-- <li> {{ member.education5short }} </li> -->
-  <li> {{ member.education6short }} </li>
-  {% endif %}
+  <nav class="profile-links" aria-label="Profile links">
+    {% if member.email %}<a href="mailto:{{ member.email }}" aria-label="Email" title="Email"><i class="fa fa-envelope-square" aria-hidden="true"></i></a>{% endif %}
+    {% if member.resume %}<a href="{{ site.resume_url }}" aria-label="Résumé" title="Résumé" target="_blank" rel="noopener noreferrer"><i class="fa fa-file-text-o" aria-hidden="true"></i></a>{% endif %}
+    {% if member.linkedin %}<a href="{{ member.linkedin }}" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a>{% endif %}
+    {% if member.github %}<a href="{{ member.github }}" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa fa-github-square" aria-hidden="true"></i></a>{% endif %}
+    {% if member.researchgate %}<a href="{{ member.researchgate }}" aria-label="ResearchGate" title="ResearchGate" target="_blank" rel="noopener noreferrer"><i class="ai ai-researchgate-square" aria-hidden="true"></i></a>{% endif %}
+  </nav>
+  <ul class="education-list" aria-label="Education">
+    <li>{{ member.education1short | escape }}</li>
+    <li>{{ member.education2short | escape }}</li>
+    <li>{{ member.education3short | escape }}</li>
   </ul>
-</div>
-
-{% endfor %}
-</div>
-
-<section class="well research-focus-panel" aria-labelledby="research-focus-heading">
-<h2 id="research-focus-heading">Research focus</h2>
-<ul>
-  <li><strong>Model and framework development:</strong> model structure, validation and analytical methodologies.</li>
-  <li><strong>Energy systems, efficiency and decarbonization:</strong> integrated modelling and experimental energy research.</li>
-  <li><strong>Transport energy, emissions and decarbonization:</strong> low-carbon transitions, vehicle emissions and inventories.</li>
-  <li><strong>Aerosols, clouds and climate impacts:</strong> atmospheric relationships and climate effects on host–parasite systems.</li>
-</ul>
 </section>
+{% endfor %}
 
-{% if site.data.news.size > 0 %}
-<div class="well">
-<h4>News</h4>
-
-  {% for article in site.data.news limit:4 %}
-  {{ article.date }}
-    <p>{{ article.headline }}</p>
-  {% endfor %}
-  
-  <h4><a href="{{ site.url }}{{ site.baseurl }}/allnews.html">... see all News</a></h4>
-
-</div>
-{% endif %}
-
-{% if site.data.events.size > 0 %}
-<div class="well">
-<h4>Upcoming Events</h4>
-  {% for article in site.data.events limit:5 %}
-  <b>{{ article.date }}</b>
-    <p>{{ article.headline }}<br/>
-    <i>{{ article.location }}</i></p>
-  {% endfor %}
-</div>
-{% endif %}
-
-<!-- <div class="well"> -->
-<!-- <h4>Funding</h4> -->
-<!--   <style> -->
-<!--    .mycenter { -->
-<!--       display: block; -->
-<!--       margin-left: auto; -->
-<!--       margin-right: auto; -->
-<!--    } -->
-<!--   </style> -->
-<!--  {% for funder in site.data.funders %} -->
-<!--  {% if funder.url %} --> 
-<!--   <a href="{{funder.url}}" target="_blank"><img src='/images/logopic/{{ funder.image }}' class='mycenter' style='max-height: 70px; max-width: 200px;'/></a> -->
-<!--  {% else %} -->
-<!--   <img src='/images/logopic/{{ funder.image }}' class='mycenter' style='max-height: 70px; max-width: 200px;'/> -->
-<!--  {% endif %} --> 
-<!--  {% endfor %} -->
-<!-- </div> -->
+<section markdown="0" class="well research-focus-panel" aria-labelledby="research-focus-heading">
+  <h2 id="research-focus-heading">Research focus</h2>
+  <ul class="focus-list">
+    <li><a class="focus-link" href="{{ '/research/' | relative_url }}#model-framework-development"><strong>Model and Framework Development</strong><span class="focus-detail">Model structure, validation and analytical methodologies.</span></a></li>
+    <li><a class="focus-link" href="{{ '/research/' | relative_url }}#energy-systems"><strong>Energy Systems, Efficiency and Decarbonization</strong><span class="focus-detail">Integrated modelling and experimental energy research.</span></a></li>
+    <li><a class="focus-link" href="{{ '/research/' | relative_url }}#transport-energy-emissions"><strong>Transport Energy, Emissions and Decarbonization</strong><span class="focus-detail">Low-carbon transitions, vehicle emissions and inventories.</span></a></li>
+    <li><a class="focus-link" href="{{ '/research/' | relative_url }}#aerosol-cloud-precipitation"><strong>Aerosols, Clouds and Climate Impacts</strong><span class="focus-detail">Atmospheric relationships and climate effects on host–parasite systems.</span></a></li>
+  </ul>
+</section>
 

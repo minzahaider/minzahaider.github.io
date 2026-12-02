@@ -1,5 +1,6 @@
 ---
 title: "Research"
+description: "Energy-system models, experimental efficiency research, low-carbon transport, and observational studies of aerosols and climate impacts."
 layout: gridlay
 sitemap: false
 permalink: /research/
@@ -8,6 +9,26 @@ permalink: /research/
 # Research
 
 My research examines how energy technologies, infrastructure and policy shape energy use, emissions and costs. I combine model and framework development with experimental measurements and observational data analysis. The areas below connect my current work on energy-system transitions with earlier research on combustion, vehicle emissions, atmospheric aerosols and climate impacts on ecological systems.
+{: .page-lead}
+
+<nav markdown="0" class="area-overview" aria-label="Research areas">
+  <a class="area-link" href="#model-framework-development">
+    <span class="area-link-title">Model and Framework Development</span>
+    <span class="area-link-detail">Model structure, scenario development and validation.</span>
+  </a>
+  <a class="area-link" href="#energy-systems">
+    <span class="area-link-title">Energy Systems, Efficiency and Decarbonization</span>
+    <span class="area-link-detail">Integrated energy modelling and experimental combustion research.</span>
+  </a>
+  <a class="area-link" href="#transport-energy-emissions">
+    <span class="area-link-title">Transport Energy, Emissions and Decarbonization</span>
+    <span class="area-link-detail">Low-carbon vehicle transitions, emission factors and inventories.</span>
+  </a>
+  <a class="area-link" href="#aerosol-cloud-precipitation">
+    <span class="area-link-title">Aerosols, Clouds and Climate Impacts</span>
+    <span class="area-link-detail">Observational studies of atmospheric and ecological relationships.</span>
+  </a>
+</nav>
 
 <section markdown="1" class="research-area" aria-labelledby="model-framework-development">
 
@@ -72,9 +93,6 @@ I study how vehicle technologies, energy supply, infrastructure and policy inter
 My first-author studies develop frameworks for assessing [vehicle market penetration](https://doi.org/10.1016/j.jclepro.2025.145593) and [greenhouse gas mitigation potential](https://doi.org/10.1016/j.apenergy.2023.122335). They compare carbon pricing, purchase incentives and zero-emission vehicle sales mandates through scenario analysis. Related research extends across road, rail, air and marine transport and examines biofuel and biomass-feedstock demand in relation to Clean Fuel Standard targets. This includes supply constraints and life-cycle energy and emissions parameters for bioethanol, biodiesel and renewable diesel.
 
 
-<p class="research-links"><a class="publication-action publication-action-primary" href="https://doi.org/10.1016/j.jclepro.2025.145593">Market penetration paper · 2025</a><a class="publication-action" href="https://doi.org/10.1016/j.apenergy.2023.122335">GHG mitigation paper · 2024</a></p>
-
-
 {% include research-figure.html image="/assets/research-published/transport-adoption-2025-fig6.webp" width="1835" height="939" title="Passenger, bus and freight market shares under three ZEV policy scenarios in Alberta, 2020–2050" authors="Haider, Davis and Kumar" year="2025" journal="Journal of Cleaner Production" number="6" doi="10.1016/j.jclepro.2025.145593" alt="Published nine-panel figure comparing passenger, bus and freight vehicle market shares from 2020 to 2050 under three ZEV policy scenarios in Alberta." %}
 
 </div>
@@ -88,8 +106,6 @@ My experimental transport research connects on-road passenger-vehicle measuremen
 
 A related strand investigated modal emissions from light-duty vehicles and how short-term engine operating history affects emissions. These studies connect observed vehicle behaviour with emission factors and fleet-level estimates, providing an empirical basis for evaluating transport-related air pollution. The [2017 on-road emissions paper](https://doi.org/10.1016/j.jes.2016.01.034) reports measurements of carbon monoxide, carbon dioxide and nitrogen oxides and their application to emission estimates for Delhi.
 
-
-<p class="research-links"><a class="publication-action publication-action-primary" href="https://doi.org/10.1016/j.jes.2016.01.034">On-road emissions paper · 2017</a></p>
 
 {% include research-figure.html image="/assets/research-published/onroad-emissions-2017-fig3.jpg" width="944" height="643" title="On-road emission factors and CO/CO₂ ratio versus odometer reading" authors="Jaiprakash, Habib, Kumar, Sharma and Haider" year="2017" journal="Journal of Environmental Sciences" number="3" doi="10.1016/j.jes.2016.01.034" alt="Published graph comparing CO and NOx emission factors and the CO/CO₂ ratio with odometer readings for gasoline passenger cars." %}
 

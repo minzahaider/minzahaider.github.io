@@ -18,6 +18,7 @@ for (const file of htmlFiles) {
   const relative = path.relative(root, file);
   if (/spencer@|caltech\.edu|bryngelson-research\.com|UA-167467135-1/.test(html)) problems.push(`${relative}: inherited profile content`);
   if (/\{%|\{\{/.test(html)) problems.push(`${relative}: unrendered template markup`);
+  if (!/<html\b[^>]*lang="en"/.test(html)) problems.push(`${relative}: missing document language`);
   for (const match of html.matchAll(/(?:href|src)=["']([^"']+)["']/g)) {
     const target = match[1];
     if (!target.startsWith('/') || target.startsWith('//')) continue;
@@ -33,6 +34,15 @@ for (const route of ['software/index.html', 'team/index.html', 'openings/index.h
   if (fs.existsSync(path.join(root, route))) problems.push(`Inherited output should be excluded: ${route}`);
 }
 const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
+for (const route of ['index.html', 'research/index.html', 'publications/index.html', 'teaching/index.html', 'academic-service/index.html', 'consulting/index.html', 'contact/index.html']) {
+  const html = fs.readFileSync(path.join(root, route), 'utf8');
+  if ((html.match(/<main\b/g) || []).length !== 1 || !html.includes('id="main-content"')) problems.push(`${route}: missing unique main content landmark`);
+  if (!html.includes('class="skip-link"')) problems.push(`${route}: missing skip navigation link`);
+  const ids = new Set([...html.matchAll(/\bid=["']([^"']+)["']/g)].map(match => match[1]));
+  for (const match of html.matchAll(/href=["']#([^"']+)["']/g)) {
+    if (!ids.has(match[1])) problems.push(`${route}: missing section target #${match[1]}`);
+  }
+}
 if (!home.includes('Minza Haider')) problems.push('Homepage missing owner name');
 if (!home.includes('overleaf.com/project/6b0f5c73d013cd855cb37364/share#')) problems.push('Homepage missing live résumé link');
 if (!home.includes('Résumé')) problems.push('Homepage missing Résumé label');

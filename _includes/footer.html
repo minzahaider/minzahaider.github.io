@@ -1,32 +1,24 @@
-<br/>
-<div id="footer" class="panel">
-  <div class="panel-footer">
-	<div class="container-fluid">
-	  <div class="row">
-		<div class="col-sm-4">
-			
-            <p>&copy; {{ site.time | date: '%Y' }} {{site.title | escape }} </p>
-
-              <p>{{ site.affiliation }}</p>
-
-		   <p>  </p><p>
-            		  
-		</div>
-
-		<div class="col-sm-4">
-            <p><a href="{{ '/contact/' | relative_url }}">Contact</a></p>
-            <p>{{ site.contact }}</p>
-		</div>
-
-
-		<div class="col-sm-4">
-            <p>{{ site.location }}</p>
-		</div>
-
-	  </div>
-	</div>
+<footer class="site-footer">
+  <div class="site-shell">
+    <div class="footer-top">
+      <div>
+        <p class="footer-name">{{ site.title | escape }}</p>
+        <p class="footer-description">Energy Systems Analyst and PhD Researcher<br>University of Alberta · Edmonton, Canada</p>
+      </div>
+      <div class="footer-contact">
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        <a href="{{ '/contact/' | relative_url }}">Research and collaboration enquiries</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {{ site.time | date: '%Y' }} {{ site.title | escape }}</p>
+      <nav class="footer-links" aria-label="Website links">
+        <a href="https://github.com/minzahaider">GitHub</a>
+        <a href="{{ '/aboutwebsite.html' | relative_url }}">Website acknowledgements</a>
+      </nav>
+    </div>
   </div>
-</div>
-
+</footer>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-<script src="{{ site.baseurl }}/js/bootstrap.min.js"></script>
+<script src="{{ '/js/bootstrap.min.js' | relative_url }}"></script>
+<script src="{{ '/js/site.js' | relative_url }}"></script>

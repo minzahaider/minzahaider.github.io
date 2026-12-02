@@ -1,6 +1,7 @@
 ---
 published: true
 title: "Teaching"
+description: "Teaching and marking appointments in engineering management and mechanical engineering at the University of Alberta and IIT Delhi."
 layout: gridlay
 sitemap: false
 permalink: /teaching/
@@ -8,7 +9,7 @@ permalink: /teaching/
 
 # Teaching
 
-I have supported teaching in engineering management and mechanical engineering at the University of Alberta and the Indian Institute of Technology Delhi. Teaching and marking appointments are listed below, with the most recent first.
+<p class="page-lead">I have supported teaching in engineering management and mechanical engineering at the University of Alberta and the Indian Institute of Technology Delhi. Teaching and marking appointments are listed below, with the most recent first.</p>
 
 {% assign teaching_years = site.data.teaching | group_by: "year" %}
 {% for teaching_year in teaching_years %}

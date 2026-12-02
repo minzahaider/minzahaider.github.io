@@ -1,5 +1,6 @@
 ---
 title: "Publications"
+description: "Journal papers, other publications, conference presentations, technical reports and modelling innovation."
 layout: gridlay
 sitemap: false
 permalink: /publications/
@@ -7,7 +8,18 @@ permalink: /publications/
 
 # Publications
 
+<p class="page-lead">Papers, presentations and reports from my research, alongside a modelling framework developed for government policy analysis.</p>
+
+<nav markdown="0" class="section-nav" aria-label="Publication sections">
+  <a href="#paper-publications">Papers</a>
+  <a href="#other-publications">Other publications</a>
+  <a href="#conferences-and-presentations">Conferences</a>
+  <a href="#technical-reports">Reports</a>
+  <a href="#innovation">Innovation</a>
+</nav>
+
 ## Paper publications
+{: #paper-publications}
 
 {% assign paper_publications = site.data.publist | where: "category", "paper" %}
 <div markdown="0" class="publication-grid paper-publications">
@@ -29,6 +41,7 @@ permalink: /publications/
 </div>
 
 ## Other publications
+{: #other-publications}
 
 <div class="publication-list other-publications">
 {% assign other_publications = site.data.publist | where: "category", "other" %}
@@ -42,6 +55,7 @@ permalink: /publications/
 </div>
 
 ## Conferences and presentations
+{: #conferences-and-presentations}
 
 An asterisk (*) identifies the presenter or presenters.
 
@@ -70,6 +84,7 @@ An asterisk (*) identifies the presenter or presenters.
 </ol>
 
 ## Technical reports
+{: #technical-reports}
 
 <ol class="publication-list compact-list">
 {% for report in site.data.technical_reports %}
@@ -82,6 +97,7 @@ An asterisk (*) identifies the presenter or presenters.
 </ol>
 
 ## Innovation
+{: #innovation}
 
 ### LEAP–Quebec energy–emissions modelling framework
 
