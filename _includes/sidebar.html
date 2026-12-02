@@ -1,21 +1,18 @@
 <div class="well">
-<h4>{{ site.name }}</h4>
 
 {% for member in site.data.pi %}
 <div class="row">
   {% if member.photo %}<a href="{{ site.baseurl }}/about/"><img src="{{ site.baseurl }}/images/teampic/{{ member.photo }}" alt="{{ member.name }}" class="img-responsive" width="60%" style="block:inline; margin-left:auto; margin-right:auto;" /></a>{% endif %}
-  <center><h4>{{ member.name }}</h4>
+  <div class="profile-heading"><h2>{{ member.name }}</h2>
    {% if member.info %}<p>{{ member.info }}</p>{% endif %}
-
-   {% if member.website %}<a href="{{ member.website }}" target="_blank"><i class="fa fa-home fa-2x"></i></a> {% endif %}
-   {% if member.email %}<a href="mailto:{{ member.email }}" target="_blank"><i class="fa fa-envelope-square fa-2x"></i></a> {% endif %}
-   {% if member.scholar %} <a href="{{ member.scholar }}" target="_blank"><i class="ai ai-google-scholar-square ai-2x"></i></a> {% endif %}
-   {% if member.cv %} <a href="{{ member.cv }}" target="_blank"><i class="ai ai-cv-square ai-2x"></i></a> {% endif %}
-   {% if member.resume %}<p><a href="{{ site.resume_url }}" target="_blank" rel="noopener noreferrer">Résumé</a></p>{% endif %}
-   {% if member.linkedin %}<a href="{{ member.linkedin }}" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin-square fa-2x"></i></a>{% endif %}
-   {% if member.github %} <a href="{{ member.github }}" target="_blank"><i class="fa fa-github-square fa-2x"></i></a> {% endif %}
-   {% if member.researchgate %} <a href="{{ member.researchgate }}" target="_blank"><i class="ai ai-researchgate-square ai-2x"></i></a> {% endif %}
-  </center>
+   <nav class="profile-links" aria-label="Profile links">
+   {% if member.email %}<a href="mailto:{{ member.email }}" aria-label="Email" title="Email"><i class="fa fa-envelope-square" aria-hidden="true"></i></a>{% endif %}
+   {% if member.resume %}<a href="{{ site.resume_url }}" aria-label="Résumé" title="Résumé" target="_blank" rel="noopener noreferrer"><i class="fa fa-file-text-o" aria-hidden="true"></i></a>{% endif %}
+   {% if member.linkedin %}<a href="{{ member.linkedin }}" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin-square" aria-hidden="true"></i></a>{% endif %}
+   {% if member.github %}<a href="{{ member.github }}" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="fa fa-github-square" aria-hidden="true"></i></a>{% endif %}
+   {% if member.researchgate %}<a href="{{ member.researchgate }}" aria-label="ResearchGate" title="ResearchGate" target="_blank" rel="noopener noreferrer"><i class="ai ai-researchgate-square" aria-hidden="true"></i></a>{% endif %}
+   </nav>
+  </div>
   <ul style="overflow: hidden">
   {% if member.number_educ == 1 %}
   <li> {{ member.education1short }} </li>
@@ -60,6 +57,19 @@
 
 {% endfor %}
 </div>
+
+{% if site.data.media.size > 0 %}
+<section class="well media-panel" aria-labelledby="media-engagement-heading">
+<h2 id="media-engagement-heading">Media engagement</h2>
+{% for item in site.data.media %}
+<article class="media-item">
+  <h3>{{ item.title | escape }}</h3>
+  <p>{{ item.outlet | escape }}</p>
+  <p>{% for link in item.links %}<a href="{{ link.url }}" target="_blank" rel="noopener noreferrer">{{ link.label | escape }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}</p>
+</article>
+{% endfor %}
+</section>
+{% endif %}
 
 {% if site.data.news.size > 0 %}
 <div class="well">

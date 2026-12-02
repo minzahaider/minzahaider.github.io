@@ -10,16 +10,23 @@ permalink: /teaching/
 
 ## Teaching
 
-### University of Alberta
-
-- **ENGM 530 — Project Management:** Teaching Assistant, Spring/Summer 2023, Fall 2022 and Fall 2020.
-- **MECE 371 — Heat Transfer:** Teaching Assistant, Winter 2023.
-- **MECE 420 — Feedback Control Design of Dynamic Systems:** Teaching Assistant, Winter 2022 and Spring/Summer 2021; Marking Assistant, Winter 2020.
-- **MECE 390 — Numerical Methods of Mechanical Engineers:** Teaching Assistant, Fall 2021 and Winter 2021.
-
-### Indian Institute of Technology Delhi
-
-- **NEN 100 — Professional Ethics and Social Responsibility:** Teaching Assistant, Fall 2018.
+<div class="teaching-table-wrap" role="region" aria-label="Teaching appointments" tabindex="0">
+<table class="teaching-table">
+  <caption>Teaching and marking appointments, newest first.</caption>
+  <thead><tr><th scope="col">Year</th><th scope="col">Semester</th><th scope="col">Course</th><th scope="col">Institution</th><th scope="col">Role</th></tr></thead>
+  <tbody>
+  {% for appointment in site.data.teaching %}
+  <tr>
+    <th scope="row">{{ appointment.year }}</th>
+    <td>{{ appointment.semester | escape }}</td>
+    <td><span class="course-code">{{ appointment.code | escape }}</span><span class="course-title">{{ appointment.course | escape }}</span></td>
+    <td>{{ appointment.institution | escape }}</td>
+    <td>{{ appointment.role | escape }}</td>
+  </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
 
 ## Research and professional experience
 

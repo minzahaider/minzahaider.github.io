@@ -12,6 +12,7 @@
 	</div>
 	<div class="collapse navbar-collapse" id="navbar-collapse-1">
 	  <ul class="nav navbar-nav navbar-right">
+        <li{% if page.url == '/' %} class="active"{% endif %}><a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a></li>
         {% for nav in site.nav_pages %}
           {% if nav.external %}
           <li><a href="{{ site.resume_url }}" target="_blank" rel="noopener noreferrer">{{ nav.label | default: nav.name }}</a></li>

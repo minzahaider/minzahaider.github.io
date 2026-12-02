@@ -2,9 +2,11 @@
 layout: default
 ---
 
-  <div id="homeid" class="col-sm-8">
+<div class="home-layout">
+  <main id="homeid">
 	{{ content }}
-  </div>
-  <div id="newsid" class="col-sm-4" >
+  </main>
+  <aside id="newsid" aria-label="Profile and research media">
 	{% include sidebar.html %}
-  </div>
+  </aside>
+</div>
