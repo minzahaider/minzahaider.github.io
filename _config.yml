@@ -28,8 +28,6 @@ nav_pages:
   - name: research
   - name: publications
   - name: teaching
-  - name: academic-service
-    label: Academic Service
   - name: consulting
   - name: resume
     label: Résumé

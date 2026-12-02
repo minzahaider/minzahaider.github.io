@@ -27,14 +27,15 @@ for (const file of htmlFiles) {
     if (!fs.existsSync(local)) problems.push(`${relative}: missing local target ${pathname}`);
   }
 }
-for (const route of ['about/index.html', 'research/index.html', 'publications/index.html', 'talks/index.html', 'teaching/index.html', 'academic-service/index.html', 'consulting/index.html', 'contact/index.html']) {
+for (const route of ['about/index.html', 'research/index.html', 'publications/index.html', 'talks/index.html', 'teaching/index.html', 'consulting/index.html', 'contact/index.html']) {
   if (!fs.existsSync(path.join(root, route))) problems.push(`Missing page: ${route}`);
 }
 for (const route of ['software/index.html', 'team/index.html', 'openings/index.html', 'CNAME']) {
   if (fs.existsSync(path.join(root, route))) problems.push(`Inherited output should be excluded: ${route}`);
 }
+if (fs.existsSync(path.join(root, 'academic-service/index.html'))) problems.push('Academic Service should remain unpublished');
 const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-for (const route of ['index.html', 'research/index.html', 'publications/index.html', 'teaching/index.html', 'academic-service/index.html', 'consulting/index.html', 'contact/index.html']) {
+for (const route of ['index.html', 'research/index.html', 'publications/index.html', 'teaching/index.html', 'consulting/index.html', 'contact/index.html']) {
   const html = fs.readFileSync(path.join(root, route), 'utf8');
   if ((html.match(/<main\b/g) || []).length !== 1 || !html.includes('id="main-content"')) problems.push(`${route}: missing unique main content landmark`);
   if (!html.includes('class="skip-link"')) problems.push(`${route}: missing skip navigation link`);

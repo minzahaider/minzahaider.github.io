@@ -105,4 +105,4 @@ Co-inventor of the modelling framework developed for Quebec’s Ministry of Ener
 
 
 
-[Research]({{ '/research/' | relative_url }}) · [Teaching]({{ '/teaching/' | relative_url }}) · [Academic service]({{ '/academic-service/' | relative_url }}) · [Consulting]({{ '/consulting/' | relative_url }})
+[Research]({{ '/research/' | relative_url }}) · [Teaching]({{ '/teaching/' | relative_url }}) · [Consulting]({{ '/consulting/' | relative_url }})
