@@ -7,33 +7,24 @@ permalink: /publications/
 
 # Publications
 
-Find the [full list of publications](#paper-publications) below.
-
-<div class="row publication-highlights">
-{% for paper in site.data.publist %}{% if paper.highlight %}
-<div class="col-sm-6 clearfix">
-<div class="well">
-<article class="publication-highlight">
-  <h2 class="publication-title">{{ paper.title | escape }}</h2>
-  <p>{{ paper.summary | escape }}</p>
-  <p><em>{{ paper.authors }}</em></p>
-  <p><strong><a href="https://doi.org/{{ paper.doi }}">{{ paper.display | escape }} ({{ paper.year }})</a></strong></p>
-</article>
-</div>
-</div>
-{% endif %}{% endfor %}
-</div>
-
 ## Paper publications
 
-<div class="publication-list paper-publications">
 {% assign paper_publications = site.data.publist | where: "category", "paper" %}
+<div markdown="0" class="publication-grid paper-publications">
 {% for paper in paper_publications %}
-<p class="publication-entry">
-  <strong>{{ paper.title | escape }}</strong><br>
-  <em>{{ paper.authors }}</em><br>
-  {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">{{ paper.display | escape }} ({{ paper.year }})</a>{% else %}{{ paper.display | escape }} ({{ paper.year }}){% endif %}
-</p>
+<article class="well publication-highlight">
+  <h3 class="publication-title">{{ paper.title | escape }}</h3>
+  <p class="publication-summary">{{ paper.summary | escape }}</p>
+  <p class="citation-authors">{{ paper.authors }}</p>
+  <p class="citation-source">{{ paper.display | escape }} ({{ paper.year }})</p>
+  <div class="publication-actions">
+    <a class="publication-action publication-action-primary" href="https://doi.org/{{ paper.doi }}" aria-label="DOI for {{ paper.title | escape }}">DOI</a>
+    <button class="publication-action" type="button" data-toggle="collapse" data-target="#citation-{{ forloop.index }}" aria-expanded="false" aria-controls="citation-{{ forloop.index }}" aria-label="BibTeX citation for {{ paper.title | escape }}">BibTeX</button>
+  </div>
+  <div class="collapse publication-citation" id="citation-{{ forloop.index }}">
+    <pre><code>{{ paper.bibtex | escape }}</code></pre>
+  </div>
+</article>
 {% endfor %}
 </div>
 

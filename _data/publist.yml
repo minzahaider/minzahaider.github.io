@@ -4,6 +4,16 @@
   display: Journal of Cleaner Production 509, 145593
   year: 2025
   doi: 10.1016/j.jclepro.2025.145593
+  bibtex: |
+    @article{haider2025framework,
+      title = {A framework for analyzing the market penetration of low-carbon road vehicles},
+      author = {Haider, M. and Davis, M. and Kumar, A.},
+      journal = {Journal of Cleaner Production},
+      year = {2025},
+      volume = {509},
+      pages = {145593},
+      doi = {10.1016/j.jclepro.2025.145593}
+    }
   highlight: true
   summary: Compares vehicle ownership costs and technology adoption across nine policy scenarios in Alberta through 2050. The study finds that zero-emission vehicle sales mandates produce a stronger transition than carbon pricing or purchase incentives alone.
 
@@ -13,6 +23,16 @@
   display: Applied Energy 358, 122335
   year: 2024
   doi: 10.1016/j.apenergy.2023.122335
+  bibtex: |
+    @article{haider2024mitigation,
+      title = {Development of a framework to assess the greenhouse gas mitigation potential from the adoption of low-carbon road vehicles in a hydrocarbon-rich region},
+      author = {Haider, M. and Davis, M. and Kumar, A.},
+      journal = {Applied Energy},
+      year = {2024},
+      volume = {358},
+      pages = {122335},
+      doi = {10.1016/j.apenergy.2023.122335}
+    }
   highlight: true
   summary: Connects vehicle adoption with upstream fuel production to assess the energy use and greenhouse gas implications of road-transport policies. Applied to Alberta, the framework compares carbon pricing, purchase incentives and zero-emission vehicle sales mandates across nine scenarios through 2050.
 
@@ -29,6 +49,17 @@
   display: Journal of Parasitic Diseases 44, 476–480
   year: 2020
   doi: 10.1007/s12639-020-01214-8
+  bibtex: |
+    @article{rizvi2020climate,
+      title = {How climate change affects parasites: the case of trematode parasite Clinostomum complanatum and its fish host Trichogaster fasiatus},
+      author = {Rizvi, A. and Chaudhary, R. and Haider, M. and Naseem, I.},
+      journal = {Journal of Parasitic Diseases},
+      year = {2020},
+      volume = {44},
+      pages = {476--480},
+      doi = {10.1007/s12639-020-01214-8}
+    }
+  summary: Using climate and fish-infection data from Aligarh, India, this retrospective study examines how environmental conditions relate to a trematode parasite and its freshwater fish host. Analysis of the 2007–2013 records identifies surface air temperature as a significant predictor of infection.
 
 - title: A review of medicinal plants used by tribal people of South Gujarat, India
   category: other
@@ -42,3 +73,14 @@
   display: Journal of Environmental Sciences 53, 39–47
   year: 2017
   doi: 10.1016/j.jes.2016.01.034
+  bibtex: |
+    @article{jaiprakash2017emissions,
+      title = {On-road emissions of CO, CO2 and NOX from four wheeler and emission estimates for Delhi},
+      author = {Jaiprakash and Habib, G. and Kumar, A. and Sharma, A. and Haider, M.},
+      journal = {Journal of Environmental Sciences},
+      year = {2017},
+      volume = {53},
+      pages = {39--47},
+      doi = {10.1016/j.jes.2016.01.034}
+    }
+  summary: Measures real-world carbon monoxide, carbon dioxide and nitrogen oxides emissions from passenger cars using a mobile tailpipe-sampling system. The measured emission factors inform Delhi’s vehicle-emissions inventory and highlight the importance of accounting for fuel type, vehicle age and maintenance when assessing road transport emissions.

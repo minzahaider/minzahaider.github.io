@@ -61,15 +61,23 @@ a:focus-visible, button:focus-visible { outline: 2px solid #158cba; outline-offs
 .media-carousel .carousel-control.left { border-radius: 4px 0 0 4px; }
 .media-carousel .carousel-control.right { border-radius: 0 4px 4px 0; }
 
-/* The same two-column wells used for Allan Lab's publication blocks. */
-.publication-title { font-size: 16px; line-height: inherit; font-weight: 700; margin: 0 0 11px; }
-.publication-highlight p:last-child { margin-bottom: 0; }
-.publication-entry { margin-bottom: 22px; }
-.publication-list { padding-left: 0; }
+/* Matching paper blocks, typography and action buttons. */
+.publication-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin: 24px 0 32px; }
+.publication-highlight { display: flex; flex-direction: column; min-width: 0; margin: 0; padding: 20px; font-size: 16px; line-height: 1.5; }
+.publication-title { font-size: 16px; line-height: 1.5; font-weight: 700; margin: 0 0 12px; }
+.publication-highlight p { margin: 0 0 12px; }
+.publication-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: auto; padding-top: 4px; }
+.publication-action { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 6px 12px; border: 1px solid #ccc; border-radius: 4px; background: #fff; color: #555; font-family: inherit; font-size: 14px; font-weight: 600; line-height: 1.5; text-decoration: none; cursor: pointer; }
+.publication-action:hover, .publication-action:focus { background: #eee; color: #333; text-decoration: none; }
+.publication-action-primary { background: #158cba; border-color: #158cba; color: #fff; }
+.publication-action-primary:hover, .publication-action-primary:focus { background: #107398; border-color: #107398; color: #fff; }
+.publication-citation pre { margin: 12px 0 0; padding: 12px; font-size: 14px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; word-break: normal; }
+.publication-entry { margin-bottom: 24px; font-size: 16px; line-height: 1.5; }
+.publication-list { padding-left: 0; font-size: 16px; line-height: 1.5; }
 .compact-list { padding-left: 24px; }
-.compact-list > li { margin-bottom: 22px; padding-left: 0; }
-.compact-list h4 { font-size: 16px; line-height: inherit; font-weight: 700; margin: 0 0 11px; }
-.citation-authors, .citation-source { margin-bottom: 11px; }
+.compact-list > li { margin-bottom: 24px; padding-left: 0; }
+.compact-list h4 { font-size: 16px; line-height: 1.5; font-weight: 700; margin: 0 0 12px; }
+.citation-authors, .citation-source { margin-bottom: 12px; }
 .citation-authors { font-style: italic; }
 
 /* Teaching retains the requested year/semester/course/institution order. */
@@ -86,6 +94,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid #158cba; outline-offs
   .navbar-nav > li > a { padding-left: 8px; padding-right: 8px; }
 }
 @media (max-width: 767px) {
+  .publication-grid { grid-template-columns: 1fr; }
   #newsid { margin-top: 22px; }
   .media-slide-image { height: 300px !important; }
   .media-carousel .carousel-control { height: 300px; }

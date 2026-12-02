@@ -42,7 +42,7 @@ for (const heading of ['Paper publications', 'Other publications', 'Conferences 
   if (!publications.includes(heading)) problems.push(`Publications missing section: ${heading}`);
 }
 const highlightCount = (publications.match(/class="publication-highlight"/g) || []).length;
-if (highlightCount !== 2) problems.push(`Expected two first-author highlights, found ${highlightCount}`);
+if (highlightCount !== 4) problems.push(`Expected four paper blocks, found ${highlightCount}`);
 for (const title of ['Neglected atmospheric microplastic pollution', 'How climate change affects parasites', 'A review of medicinal plants', 'On-road emissions of CO']) {
   if (!publications.includes(title)) problems.push(`Missing coauthored publication: ${title}`);
 }
