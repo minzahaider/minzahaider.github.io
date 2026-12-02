@@ -41,7 +41,7 @@ const publications = fs.readFileSync(path.join(root, 'publications/index.html'),
 for (const heading of ['Paper publications', 'Other publications', 'Conferences and presentations', 'Technical reports', 'Innovation']) {
   if (!publications.includes(heading)) problems.push(`Publications missing section: ${heading}`);
 }
-const highlightCount = (publications.match(/class="publication-highlight"/g) || []).length;
+const highlightCount = (publications.match(/class="[^"]*\bpublication-highlight\b[^"]*"/g) || []).length;
 if (highlightCount !== 4) problems.push(`Expected four paper blocks, found ${highlightCount}`);
 for (const title of ['Neglected atmospheric microplastic pollution', 'How climate change affects parasites', 'A review of medicinal plants', 'On-road emissions of CO']) {
   if (!publications.includes(title)) problems.push(`Missing coauthored publication: ${title}`);
