@@ -1,6 +1,6 @@
 {% if site.data.media.size > 0 %}
-<section id="media-carousel" class="carousel slide media-carousel" data-ride="carousel" data-interval="false" aria-label="Media engagement slideshow">
-  <div class="carousel-inner" role="list">
+<section markdown="0" id="media-carousel" class="carousel slide media-carousel" data-ride="carousel" data-interval="false" aria-label="Media engagement slideshow">
+  <div markdown="0" class="carousel-inner" role="list">
     {% for item in site.data.media %}
     {% assign feature_link = item.links | first %}
     <div class="item{% if forloop.first %} active{% endif %}" role="listitem">

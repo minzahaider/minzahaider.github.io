@@ -36,6 +36,7 @@ const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 if (!home.includes('Minza Haider')) problems.push('Homepage missing owner name');
 if (!home.includes('overleaf.com/project/6b0f5c73d013cd855cb37364/share#')) problems.push('Homepage missing live résumé link');
 if (!home.includes('Résumé')) problems.push('Homepage missing Résumé label');
+if ((home.match(/<img\b[^>]*class="media-slide-image"/g) || []).length !== 2) problems.push('Homepage media slideshow images were not rendered');
 const publications = fs.readFileSync(path.join(root, 'publications/index.html'), 'utf8');
 for (const heading of ['Full list of publications', 'Conferences and presentations', 'Technical reports', 'Innovation']) {
   if (!publications.includes(heading)) problems.push(`Publications missing section: ${heading}`);
