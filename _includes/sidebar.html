@@ -1,3 +1,4 @@
+{% unless include.section == "interests" %}
 {% for member in site.data.pi %}
 <section markdown="0" class="profile-panel" aria-label="Portrait, contact links and education">
   {% if member.photo %}<img class="profile-portrait" src="{{ member.photo | relative_url }}" alt="{{ member.name | escape }}" width="460" height="460" fetchpriority="high">{% endif %}
@@ -15,7 +16,9 @@
   </ul>
 </section>
 {% endfor %}
+{% endunless %}
 
+{% unless include.section == "profile" %}
 <section markdown="0" class="well research-interests-panel" aria-labelledby="research-interests-heading">
   <h2 id="research-interests-heading">Research interests</h2>
   <ul class="research-keywords">
@@ -29,4 +32,5 @@
   </ul>
   <a class="button button-primary" href="{{ '/research/' | relative_url }}">Explore my research</a>
 </section>
+{% endunless %}
 

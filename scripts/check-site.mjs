@@ -87,3 +87,5 @@ for (const course of ['ENGM 530', 'MECE 371', 'MECE 420', 'MECE 390', 'NEN 100']
 }
 if (problems.length) throw new Error(problems.join('\n'));
 console.log(`Checked ${htmlFiles.length} HTML pages, local links, owner identity, and live résumé navigation.`);
+const { checkHomeLayout } = await import('./check-home-layout.mjs');
+await checkHomeLayout(root);
