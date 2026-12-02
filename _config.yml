@@ -25,16 +25,13 @@ contact: >
 
 # Pages shown in navbar
 nav_pages:
-  - name: about
   - name: research
   - name: publications
-  - name: talks
+  - name: teaching
+    label: Teaching & Experience
   - name: resume
     label: Résumé
     external: true
-  - name: contact
-# - name: team
-# - name: teaching
 
 # Do you want to group your publications by year? {true/false}
 group_pub_by_year: true

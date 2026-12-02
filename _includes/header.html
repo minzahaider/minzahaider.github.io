@@ -7,17 +7,17 @@
 		<span class="icon-bar"></span>
 		<span class="icon-bar"></span>
 	  </button>
-      <a class="navbar-brand" href="{{ site.baseurl }}/">{{ site.title | escape }}</a>
+      <a class="navbar-brand" href="{{ site.baseurl }}/" aria-label="{{ site.title | escape }} home">{{ site.title | escape }}</a>
 
 	</div>
 	<div class="collapse navbar-collapse" id="navbar-collapse-1">
 	  <ul class="nav navbar-nav navbar-right">
-		<li><a href="{{ site.baseurl }}/">Home</a></li>
         {% for nav in site.nav_pages %}
           {% if nav.external %}
           <li><a href="{{ site.resume_url }}" target="_blank" rel="noopener noreferrer">{{ nav.label | default: nav.name }}</a></li>
           {% else %}
-          <li><a href="{{ site.baseurl }}/{{ nav.name }}/">{{ nav.label | default: nav.name | capitalize }}</a></li>
+          {% assign nav_path = '/' | append: nav.name | append: '/' %}
+          <li{% if page.url == nav_path %} class="active"{% endif %}><a href="{{ nav_path | relative_url }}"{% if page.url == nav_path %} aria-current="page"{% endif %}>{% if nav.label %}{{ nav.label | escape }}{% else %}{{ nav.name | capitalize }}{% endif %}</a></li>
           {% endif %}
         {% endfor %}
 	  </ul>
