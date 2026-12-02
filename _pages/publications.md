@@ -7,32 +7,22 @@ permalink: /publications/
 
 # Publications
 
-## Research highlights
+At the end of this page, you can find the [full list of publications](#full-list-of-publications).
 
-Two first-author papers on the transition to low-carbon road transportation. The [full publication list](#full-list-of-publications), [conference presentations](#conferences-and-presentations), [technical reports](#technical-reports) and [innovation](#innovation) appear below.
-
-<div class="publication-highlights">
+<div class="row publication-highlights">
 {% for paper in site.data.publist %}{% if paper.highlight %}
+<div class="col-sm-6 clearfix">
+<div class="well">
 <article class="publication-highlight">
-  <h3><a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a></h3>
+  <h2 class="publication-title">{{ paper.title | escape }}</h2>
   <p>{{ paper.summary | escape }}</p>
-  <p class="citation-authors">{{ paper.authors }}</p>
-  <p class="citation-source"><a href="https://doi.org/{{ paper.doi }}">{{ paper.display | escape }} ({{ paper.year }})</a></p>
+  <p><em>{{ paper.authors }}</em></p>
+  <p><strong><a href="https://doi.org/{{ paper.doi }}">{{ paper.display | escape }} ({{ paper.year }})</a></strong></p>
 </article>
+</div>
+</div>
 {% endif %}{% endfor %}
 </div>
-
-## Full list of publications
-
-<ol class="publication-list">
-{% for paper in site.data.publist %}
-<li>
-  <h3>{% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">{{ paper.title | escape }}</a>{% else %}{{ paper.title | escape }}{% endif %}</h3>
-  <p class="citation-authors">{{ paper.authors }}</p>
-  <p class="citation-source"><em>{{ paper.display | escape }}</em> ({{ paper.year }}).{% if paper.doi %} <a href="https://doi.org/{{ paper.doi }}">DOI</a>{% endif %}</p>
-</li>
-{% endfor %}
-</ol>
 
 ## Conferences and presentations
 
@@ -80,4 +70,18 @@ An asterisk (*) identifies the presenter or presenters.
 
 Co-inventor of the modelling framework developed for Quebec’s Ministry of Energy and Natural Resources (MERN). The framework combines transport technology adoption with energy and emissions modelling to assess policy scenarios through 2050. Contributions include model development, a transportation training manual, and workshops for government stakeholders.
 
-[Explore the research areas]({{ '/research/' | relative_url }}) · [Teaching, positions and academic service]({{ '/teaching/' | relative_url }})
+
+
+## Full list of publications
+
+<div class="publication-list">
+{% for paper in site.data.publist %}
+<p class="publication-entry">
+  <strong>{{ paper.title | escape }}</strong><br>
+  <em>{{ paper.authors }}</em><br>
+  {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">{{ paper.display | escape }} ({{ paper.year }})</a>{% else %}{{ paper.display | escape }} ({{ paper.year }}){% endif %}
+</p>
+{% endfor %}
+</div>
+
+[Research]({{ '/research/' | relative_url }}) · [Teaching]({{ '/teaching/' | relative_url }}) · [Academic service]({{ '/academic-service/' | relative_url }}) · [Consulting]({{ '/consulting/' | relative_url }})

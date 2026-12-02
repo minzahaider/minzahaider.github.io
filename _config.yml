@@ -28,7 +28,9 @@ nav_pages:
   - name: research
   - name: publications
   - name: teaching
-    label: Teaching & Experience
+  - name: academic-service
+    label: Academic Service
+  - name: consulting
   - name: resume
     label: Résumé
     external: true

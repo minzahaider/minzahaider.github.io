@@ -26,7 +26,7 @@ for (const file of htmlFiles) {
     if (!fs.existsSync(local)) problems.push(`${relative}: missing local target ${pathname}`);
   }
 }
-for (const route of ['about/index.html', 'research/index.html', 'publications/index.html', 'talks/index.html', 'teaching/index.html', 'contact/index.html']) {
+for (const route of ['about/index.html', 'research/index.html', 'publications/index.html', 'talks/index.html', 'teaching/index.html', 'academic-service/index.html', 'consulting/index.html', 'contact/index.html']) {
   if (!fs.existsSync(path.join(root, route))) problems.push(`Missing page: ${route}`);
 }
 for (const route of ['software/index.html', 'team/index.html', 'openings/index.html', 'CNAME']) {
@@ -37,7 +37,7 @@ if (!home.includes('Minza Haider')) problems.push('Homepage missing owner name')
 if (!home.includes('overleaf.com/project/6b0f5c73d013cd855cb37364/share#')) problems.push('Homepage missing live résumé link');
 if (!home.includes('Résumé')) problems.push('Homepage missing Résumé label');
 const publications = fs.readFileSync(path.join(root, 'publications/index.html'), 'utf8');
-for (const heading of ['Research highlights', 'Full list of publications', 'Conferences and presentations', 'Technical reports', 'Innovation']) {
+for (const heading of ['Full list of publications', 'Conferences and presentations', 'Technical reports', 'Innovation']) {
   if (!publications.includes(heading)) problems.push(`Publications missing section: ${heading}`);
 }
 const highlightCount = (publications.match(/class="publication-highlight"/g) || []).length;

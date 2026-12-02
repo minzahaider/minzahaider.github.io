@@ -19,4 +19,4 @@ I develop analytical frameworks and energy-system models using LEAP, Python and 
 
 [Explore my research]({{ '/research/' | relative_url }}) or [read my publications]({{ '/publications/' | relative_url }}).
 
-[Teaching & experience]({{ '/teaching/' | relative_url }}) · [Résumé]({{ site.resume_url }}) · [Contact]({{ '/contact/' | relative_url }})
+[Teaching]({{ '/teaching/' | relative_url }}) · [Academic service]({{ '/academic-service/' | relative_url }}) · [Consulting]({{ '/consulting/' | relative_url }}) · [Résumé]({{ site.resume_url }}) · [Contact]({{ '/contact/' | relative_url }})
