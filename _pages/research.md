@@ -91,7 +91,7 @@ A related strand investigated modal emissions from light-duty vehicles and how s
 
 <p class="research-links"><a class="publication-action publication-action-primary" href="https://doi.org/10.1016/j.jes.2016.01.034">On-road emissions paper · 2017</a></p>
 
-{% include research-figure.html image="/assets/research-published/onroad-emissions-2017-fig1.jpg" width="1587" height="480" title="On-road mobile sampling system and measuring instruments" authors="Jaiprakash, Habib, Kumar, Sharma and Haider" year="2017" journal="Journal of Environmental Sciences" number="1" doi="10.1016/j.jes.2016.01.034" alt="Original published diagram of a passenger car towing an emissions-sampling trolley, showing the exhaust coupler, flexible tube, stainless-steel duct, flue-gas analyser, velocity probe, temperature and humidity sensors, and GPS." %}
+{% include research-figure.html image="/assets/research-published/onroad-emissions-2017-fig3.jpg" width="944" height="643" title="On-road emission factors and CO/CO₂ ratio versus odometer reading" authors="Jaiprakash, Habib, Kumar, Sharma and Haider" year="2017" journal="Journal of Environmental Sciences" number="3" doi="10.1016/j.jes.2016.01.034" alt="Published graph comparing CO and NOx emission factors and the CO/CO₂ ratio with odometer readings for gasoline passenger cars." %}
 
 </div>
 </section>
