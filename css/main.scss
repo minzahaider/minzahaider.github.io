@@ -69,8 +69,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid #158cba; outline-offs
 .publication-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: auto; padding-top: 4px; }
 .publication-action { display: inline-flex; align-items: center; justify-content: center; min-height: 36px; padding: 6px 12px; border: 1px solid #ccc; border-radius: 4px; background: #fff; color: #555; font-family: inherit; font-size: 14px; font-weight: 600; line-height: 1.5; text-decoration: none; cursor: pointer; }
 .publication-action:hover, .publication-action:focus { background: #eee; color: #333; text-decoration: none; }
-.publication-action-primary { background: #158cba; border-color: #158cba; color: #fff; }
-.publication-action-primary:hover, .publication-action-primary:focus { background: #107398; border-color: #107398; color: #fff; }
+.publication-action-primary { background: #107398; border-color: #107398; color: #fff; }
+.publication-action-primary:hover, .publication-action-primary:focus { background: #0c5a78; border-color: #0c5a78; color: #fff; }
 .publication-citation pre { margin: 12px 0 0; padding: 12px; font-size: 14px; line-height: 1.5; white-space: pre-wrap; overflow-wrap: anywhere; word-break: normal; }
 .publication-entry { margin-bottom: 24px; font-size: 16px; line-height: 1.5; }
 .publication-list { padding-left: 0; font-size: 16px; line-height: 1.5; }
