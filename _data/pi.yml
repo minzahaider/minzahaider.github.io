@@ -1,21 +1,18 @@
-- name: Dr. Spencer H. Bryngelson
-  photo: Spencer.jpg
-  info: Senior Postdoctoral Scholar
-  email: spencer@caltech.edu
-  github: https://github.com/sbryngelson
-  researchgate: https://www.researchgate.net/profile/Spencer_Bryngelson
-  scholar: https://scholar.google.com/citations?user=dM-nHdMAAAAJ&hl=en
-  cv: https://github.com/sbryngelson/cv/blob/master/cv_bryngelson.pdf 
-  number_educ: 6
-  education1: (2018- ) Senior Postdoc, Caltech (with <a href="https://colonius.caltech.edu" target="_blank">Tim Colonius</a>)
-  education2: (2019) Visiting Researcher, MIT (with <a href="https://colonius.caltech.edu" target="_blank">Themis Sapsis</a>)
-  education3: (2017-8) Postdoc, Center for Exascale Simulation of Plasma-Coupled Combustion (XPACC, with <a href="https://viterbi.usc.edu/directory/faculty/Pantano-Rubino/Carlos" target="_blank">Carlos Pantano</a>, <a href="http://acoustics.ae.illinois.edu/" target="_blank">Dan Bodony</a>, <a href="http://jbfreund.mechse.illinois.edu/" target="_blank">Jon Freund</a>)
-  education4: (2017) Ph.D. Theoretical and Applied Mechanics, University of Illinois at Urbana-Champaign (with <a href="https://aerospace.illinois.edu/directory/profile/jbfreund" target="_blank">Jon Freund</a>)
-  education5: (2015) M.S. Theoretical and Applied Mechanics, University of Illinois at Urbana-Champaign (with certificate in Computational Science & Engineering)
-  education6: (2013) B.S. and B.S. University of Michigan-Dearborn (Mechanical Engineering and Engineering Mathematics)
-  education1short: (2018- ) Senior Postdoc, Caltech 
-  education2short: (2019) Visiting Researcher, MIT 
-  education3short: (2017-8) Postdoc, XPACC 
-  education4short: (2017) Ph.D. TAM, UIUC 
-  education5short: (2015) M.S. TAM/CSE, UIUC
-  education6short: (2013) B.S.+B.S, Michigan
+- name: Minza Haider
+  photo: null
+  info: Energy Systems Analyst and PhD Researcher, University of Alberta
+  email: minza@ualberta.ca
+  location: Edmonton, Alberta, Canada
+  github: https://github.com/minzahaider
+  linkedin: https://www.linkedin.com/in/minzahaider/
+  researchgate: https://www.researchgate.net/profile/Minza-Haider-2
+  scholar: null
+  cv: null
+  resume: true
+  number_educ: 3
+  education1: "(2026–present) Ph.D. in Engineering Management, University of Alberta"
+  education2: "(2023) M.Sc. in Engineering Management, University of Alberta"
+  education3: "(2015) B.Tech. in Mechanical Engineering, Uttar Pradesh Technical University"
+  education1short: Ph.D. Engineering Management, University of Alberta (2026–present)
+  education2short: M.Sc. Engineering Management, University of Alberta (2023)
+  education3short: B.Tech. Mechanical Engineering, Uttar Pradesh Technical University (2015)

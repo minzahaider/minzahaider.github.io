@@ -3,13 +3,16 @@
 
 {% for member in site.data.pi %}
 <div class="row">
-  <a href="{{site.url}}{{site.baseurl}}/about"><img src="{{ site.url }}{{ site.baseurl }}/images/teampic/{{ member.photo }}" class="img-responsive" width="60%" style="block:inline; margin-left:auto; margin-right:auto;" /></a>
+  {% if member.photo %}<a href="{{ site.baseurl }}/about/"><img src="{{ site.baseurl }}/images/teampic/{{ member.photo }}" alt="{{ member.name }}" class="img-responsive" width="60%" style="block:inline; margin-left:auto; margin-right:auto;" /></a>{% endif %}
   <center><h4>{{ member.name }}</h4>
+   {% if member.info %}<p>{{ member.info }}</p>{% endif %}
 
    {% if member.website %}<a href="{{ member.website }}" target="_blank"><i class="fa fa-home fa-2x"></i></a> {% endif %}
    {% if member.email %}<a href="mailto:{{ member.email }}" target="_blank"><i class="fa fa-envelope-square fa-2x"></i></a> {% endif %}
    {% if member.scholar %} <a href="{{ member.scholar }}" target="_blank"><i class="ai ai-google-scholar-square ai-2x"></i></a> {% endif %}
    {% if member.cv %} <a href="{{ member.cv }}" target="_blank"><i class="ai ai-cv-square ai-2x"></i></a> {% endif %}
+   {% if member.resume %}<p><a href="{{ site.resume_url }}" target="_blank" rel="noopener noreferrer">Résumé</a></p>{% endif %}
+   {% if member.linkedin %}<a href="{{ member.linkedin }}" aria-label="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fa fa-linkedin-square fa-2x"></i></a>{% endif %}
    {% if member.github %} <a href="{{ member.github }}" target="_blank"><i class="fa fa-github-square fa-2x"></i></a> {% endif %}
    {% if member.researchgate %} <a href="{{ member.researchgate }}" target="_blank"><i class="ai ai-researchgate-square ai-2x"></i></a> {% endif %}
   </center>
@@ -58,6 +61,7 @@
 {% endfor %}
 </div>
 
+{% if site.data.news.size > 0 %}
 <div class="well">
 <h4>News</h4>
 
@@ -69,7 +73,9 @@
   <h4><a href="{{ site.url }}{{ site.baseurl }}/allnews.html">... see all News</a></h4>
 
 </div>
+{% endif %}
 
+{% if site.data.events.size > 0 %}
 <div class="well">
 <h4>Upcoming Events</h4>
   {% for article in site.data.events limit:5 %}
@@ -78,6 +84,7 @@
     <i>{{ article.location }}</i></p>
   {% endfor %}
 </div>
+{% endif %}
 
 <!-- <div class="well"> -->
 <!-- <h4>Funding</h4> -->

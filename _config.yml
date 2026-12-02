@@ -1,34 +1,38 @@
 # Site settings
-title: Dr. Spencer Bryngelson
-email: spencer@caltech.edu
-description: Academic webpage of Dr. Spencer H. Bryngelson
+title: Minza Haider
+email: minza@ualberta.ca
+description: Energy systems modelling, low-carbon transportation, and evidence-based decarbonization pathways.
 baseurl: ""
-url: ""
-affiliation: I am part of the <a href="http://www.eas.caltech.edu/" target="_blank">Division of Engineering and Applied Science</a> at the California Institute of Technology
+url: "https://minzahaider.github.io"
+affiliation: >
+  Energy Systems Analyst and PhD Researcher<br/>
+  <a href="https://www.ualberta.ca/">University of Alberta</a>
+resume_url: "https://www.overleaf.com/project/6b0f5c73d013cd855cb37364/share#6feaa73905ec2cc44ad81183afbc58ad830ce86081950579"
 
 # Google analytics ID
-google_analytics: UA-167467135-1
+google_analytics:
 
 # Location info. (shown in footer)
 location: >
-  Coordinates: <br/>
-  Gates-Thomas Laboratory <br/>
-  California Institute of Technology <br/>
-  1200 E California Blvd<br/>
-  Pasadena, CA 91125, MC104-44<br/>
+  Edmonton, Alberta<br/>
+  Canada
 
 # Contact info. (shown in footer)
 contact: >
-    Contact Spencer via email: <a href="mailto:spencer@caltech.edu" target="_blank">spencer@caltech.edu</a> <br/>
-    <br/><a href="/aboutwebsite.html">Use this webpage as a template for your own!</a>
+    <a href="mailto:minza@ualberta.ca">minza@ualberta.ca</a><br/>
+    <a href="https://github.com/minzahaider">GitHub</a><br/>
+    <a href="/aboutwebsite.html">Website acknowledgements</a>
 
 # Pages shown in navbar
 nav_pages:
   - name: about
+  - name: research
   - name: publications
   - name: talks
-  - name: research
-  - name: software
+  - name: resume
+    label: Résumé
+    external: true
+  - name: contact
 # - name: team
 # - name: teaching
 
@@ -41,6 +45,20 @@ include:
 
 sass:
   sass_dir: _sass
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - LICENSE
+  - scripts
+  - makebib.py
+  - papers
+  - images
+  - favicon.ico
+  - .sass-cache
+  - .github
+  - .gitignore
 
 # Conversion
 markdown: kramdown

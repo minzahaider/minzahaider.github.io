@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Teaching"
 layout: gridlay
 sitemap: false

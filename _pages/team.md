@@ -1,4 +1,5 @@
 ---
+published: false
 title: "Team"
 layout: gridlay
 sitemap: false
