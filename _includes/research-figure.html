@@ -1,0 +1,11 @@
+{% assign figure_url = include.image | relative_url %}
+<figure markdown="0" class="research-figure research-published-figure">
+  <a class="research-figure-image" href="{{ figure_url }}" target="_blank" rel="noopener noreferrer" aria-label="Open full-size figure: {{ include.title | escape }}">
+    <img src="{{ figure_url }}" width="{{ include.width }}" height="{{ include.height }}" alt="{{ include.alt | escape }}" loading="lazy">
+  </a>
+  <figcaption markdown="0">
+    <p class="research-figure-title">{{ include.title | escape }}</p>
+    <p class="research-figure-source">{{ include.authors | escape }} ({{ include.year | escape }}). <cite>{{ include.journal | escape }}</cite>, Figure {{ include.number | escape }}.</p>
+    <p class="research-figure-actions"><a href="https://doi.org/{{ include.doi | escape }}">Read paper</a><a href="{{ figure_url }}" target="_blank" rel="noopener noreferrer">View full size</a></p>
+  </figcaption>
+</figure>

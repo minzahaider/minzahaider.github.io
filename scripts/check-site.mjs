@@ -46,6 +46,13 @@ if (highlightCount !== 4) problems.push(`Expected four paper blocks, found ${hig
 for (const title of ['Neglected atmospheric microplastic pollution', 'How climate change affects parasites', 'A review of medicinal plants', 'On-road emissions of CO']) {
   if (!publications.includes(title)) problems.push(`Missing coauthored publication: ${title}`);
 }
+const research = fs.readFileSync(path.join(root, 'research/index.html'), 'utf8');
+const figureCaptions = [...research.matchAll(/<figcaption\b[^>]*>([\s\S]*?)<\/figcaption>/g)];
+if (figureCaptions.length !== 4) problems.push(`Expected four complete research figure captions, found ${figureCaptions.length}`);
+for (const [index, caption] of figureCaptions.entries()) {
+  if (/&lt;\/?(?:figure|figcaption|a|p)\b/.test(caption[1])) problems.push(`Research figure ${index + 1}: visible HTML in caption`);
+  if (!caption[1].includes('Read paper') || !caption[1].includes('View full size')) problems.push(`Research figure ${index + 1}: missing paper or full-size link`);
+}
 const teaching = fs.readFileSync(path.join(root, 'teaching/index.html'), 'utf8');
 for (const course of ['ENGM 530', 'MECE 371', 'MECE 420', 'MECE 390', 'NEN 100']) {
   if (!teaching.includes(course)) problems.push(`Missing teaching course: ${course}`);

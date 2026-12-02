@@ -90,7 +90,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid #158cba; outline-offs
 .research-figure { margin: 24px 0 0; }
 .research-figure picture, .research-figure img { display: block; width: 100%; max-width: 800px; margin: 0 auto; }
 .research-figure img { height: auto; border-radius: 4px; background: #fff; }
-.research-figure figcaption { max-width: 800px; margin: 12px auto 0; color: #555; font-size: 14px; line-height: 1.5; }
+.research-figure-image { display: block; max-width: 800px; margin: 0 auto; }
+.research-figure figcaption { max-width: 800px; margin: 14px auto 0; color: #555; font-size: 14px; line-height: 1.5; text-align: left; overflow-wrap: break-word; }
+.research-figure figcaption p { margin: 0; }
+.research-figure .research-figure-title { font-size: 16px; font-weight: 600; line-height: 1.5; }
+.research-figure .research-figure-source { margin-top: 4px; }
+.research-figure .research-figure-actions { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 8px; }
+.research-figure-actions a { text-decoration: underline; }
 .research-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px !important; }
 
 /* Chronological teaching lists retain semester, course, institution and role. */
