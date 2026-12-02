@@ -8,21 +8,21 @@ permalink: /teaching/
 
 # Teaching
 
-<div class="teaching-table-wrap" role="region" aria-label="Teaching appointments" tabindex="0">
-<table class="teaching-table">
-  <caption>Teaching and marking appointments, newest first.</caption>
-  <thead><tr><th scope="col">Year</th><th scope="col">Semester</th><th scope="col">Course</th><th scope="col">Institution</th><th scope="col">Role</th></tr></thead>
-  <tbody>
-  {% for appointment in site.data.teaching %}
-  <tr>
-    <th scope="row">{{ appointment.year }}</th>
-    <td>{{ appointment.semester | escape }}</td>
-    <td><span class="course-code">{{ appointment.code | escape }}</span><span class="course-title">{{ appointment.course | escape }}</span></td>
-    <td>{{ appointment.institution | escape }}</td>
-    <td>{{ appointment.role | escape }}</td>
-  </tr>
-  {% endfor %}
-  </tbody>
-</table>
-</div>
+I have supported teaching in engineering management and mechanical engineering at the University of Alberta and the Indian Institute of Technology Delhi. Teaching and marking appointments are listed below, with the most recent first.
+
+{% assign teaching_years = site.data.teaching | group_by: "year" %}
+{% for teaching_year in teaching_years %}
+<section markdown="0" class="teaching-year" aria-labelledby="teaching-{{ teaching_year.name }}">
+<h2 id="teaching-{{ teaching_year.name }}">{{ teaching_year.name }}</h2>
+<ul class="teaching-appointments">
+{% for appointment in teaching_year.items %}
+<li>
+  <p class="teaching-term">{{ appointment.semester | escape }}</p>
+  <h3 class="teaching-course"><span>{{ appointment.code | escape }}</span> · {{ appointment.course | escape }}</h3>
+  <p class="teaching-details"><strong>{{ appointment.role | escape }}</strong> · {{ appointment.institution | escape }}</p>
+</li>
+{% endfor %}
+</ul>
+</section>
+{% endfor %}
 

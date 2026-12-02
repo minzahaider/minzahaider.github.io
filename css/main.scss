@@ -80,20 +80,35 @@ a:focus-visible, button:focus-visible { outline: 2px solid #158cba; outline-offs
 .citation-authors, .citation-source { margin-bottom: 12px; }
 .citation-authors { font-style: italic; }
 
-/* Teaching retains the requested year/semester/course/institution order. */
-.teaching-table-wrap { overflow-x: auto; margin: 22px 0; }
-.teaching-table { width: 100%; min-width: 740px; }
-.teaching-table caption { color: #777; padding: 0 0 11px; }
-.teaching-table th, .teaching-table td { padding: 10px 12px; border-bottom: 1px solid #e7e7e7; vertical-align: top; }
-.teaching-table thead th { background: #fafafa; border-bottom: 2px solid #e7e7e7; }
-.teaching-table tbody th { font-weight: 400; }
-.teaching-table td:nth-child(2) { white-space: nowrap; }
-.course-code { display: block; font-weight: 700; color: #333; }
-.course-title { display: block; min-width: 190px; }
+/* Research areas and strands follow the reference's spacious academic layout. */
+.research-area { margin-top: 40px; }
+.research-area > h2 { font-size: 30px; line-height: 1.2; margin: 0 0 20px; }
+.research-card { margin: 0 0 24px; padding: 24px; background: #fafafa; border: 1px solid #e7e7e7; border-radius: 8px; font-size: 16px; line-height: 1.5; }
+.research-card > h3 { margin: 0 0 16px; font-size: 22px; line-height: 1.3; font-weight: 600; }
+.research-card > p { margin: 0 0 16px; }
+.research-card > p:last-child { margin-bottom: 0; }
+.research-figure { margin: 24px 0 0; }
+.research-figure picture, .research-figure img { display: block; width: 100%; max-width: 800px; margin: 0 auto; }
+.research-figure img { height: auto; border-radius: 4px; background: #fff; }
+.research-figure figcaption { max-width: 800px; margin: 12px auto 0; color: #555; font-size: 14px; line-height: 1.5; }
+.research-links { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 20px !important; }
+
+/* Chronological teaching lists retain semester, course, institution and role. */
+.teaching-year { margin: 30px 0; }
+.teaching-year h2 { font-size: 28px; margin: 0 0 16px; }
+.teaching-appointments { padding-left: 22px; margin: 0; }
+.teaching-appointments > li { padding-left: 6px; margin-bottom: 24px; }
+.teaching-term { font-size: 16px; line-height: 1.5; font-weight: 600; margin: 0 0 4px; }
+.teaching-course { font-size: 18px; line-height: 1.5; font-weight: 400; margin: 0 0 4px; }
+.teaching-course span { font-weight: 600; }
+.teaching-details { font-size: 16px; line-height: 1.5; margin: 0; }
+
 @media (min-width: 768px) and (max-width: 900px) {
   .navbar-nav > li > a { padding-left: 8px; padding-right: 8px; }
 }
 @media (max-width: 767px) {
+  .research-area > h2 { font-size: 26px; }
+  .research-card { padding: 18px; }
   .publication-grid { grid-template-columns: 1fr; }
   #newsid { margin-top: 22px; }
   .media-slide-image { height: 300px !important; }
