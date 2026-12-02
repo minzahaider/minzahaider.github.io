@@ -49,7 +49,7 @@ export async function checkHomeLayout(root) {
         if(nav.classList.contains('is-open'))toggle.click();
         assertClosed();
         hittable(toggle,'Menu toggle at '+width);toggle.click();await delay(30);
-        expect(nav.classList.contains('is-open')&&toggle.getAttribute('aria-expanded')==='true'&&visible(nav),'Menu did not open at '+width);
+        expect(nav.classList.contains('is-open')&&toggle.getAttribute('aria-expanded')==='true'&&visible(nav),'Menu did not open at '+width+' '+JSON.stringify({classes:nav.className,expanded:toggle.getAttribute('aria-expanded'),display:frame.contentWindow.getComputedStyle(nav).display,desktop}));
       }
       const anchors=[...nav.querySelectorAll('a[href]')].filter(anchor=>new URL(anchor.href).origin===location.origin);
       expect(anchors.length===5,'Expected Home and four internal page links at '+width);

@@ -6,7 +6,7 @@
   if (!menu || !toggle || !header) return;
   var desktop = window.matchMedia('(min-width: 1040px)');
   function setOpen(open, restoreFocus) {
-    open = Boolean(open && !desktop.matches);
+    open = Boolean(open);
     menu.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
     if (restoreFocus) toggle.focus();
@@ -27,8 +27,9 @@
     // Let the anchor's normal navigation occur before dismissing the menu.
     if (event.target.closest('a[href]')) window.setTimeout(function () { setOpen(false); }, 0);
   });
-  function handleWidthChange() {
-    setOpen(false, !desktop.matches && menu.contains(document.activeElement));
+  function handleWidthChange(event) {
+    if (event.matches) setOpen(false);
+    else if (!menu.classList.contains('is-open') && menu.contains(document.activeElement)) toggle.focus();
   }
   if (desktop.addEventListener) desktop.addEventListener('change', handleWidthChange);
   else if (desktop.addListener) desktop.addListener(handleWidthChange);
