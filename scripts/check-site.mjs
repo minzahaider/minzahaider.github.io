@@ -26,15 +26,28 @@ for (const file of htmlFiles) {
     if (!fs.existsSync(local)) problems.push(`${relative}: missing local target ${pathname}`);
   }
 }
-for (const route of ['about/index.html', 'research/index.html', 'publications/index.html', 'talks/index.html', 'contact/index.html']) {
+for (const route of ['about/index.html', 'research/index.html', 'publications/index.html', 'talks/index.html', 'teaching/index.html', 'contact/index.html']) {
   if (!fs.existsSync(path.join(root, route))) problems.push(`Missing page: ${route}`);
 }
-for (const route of ['software/index.html', 'team/index.html', 'openings/index.html', 'teaching/index.html', 'CNAME']) {
+for (const route of ['software/index.html', 'team/index.html', 'openings/index.html', 'CNAME']) {
   if (fs.existsSync(path.join(root, route))) problems.push(`Inherited output should be excluded: ${route}`);
 }
 const home = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
 if (!home.includes('Minza Haider')) problems.push('Homepage missing owner name');
 if (!home.includes('overleaf.com/project/6b0f5c73d013cd855cb37364/share#')) problems.push('Homepage missing live résumé link');
 if (!home.includes('Résumé')) problems.push('Homepage missing Résumé label');
+const publications = fs.readFileSync(path.join(root, 'publications/index.html'), 'utf8');
+for (const heading of ['Research highlights', 'Full list of publications', 'Conferences and presentations', 'Technical reports', 'Innovation']) {
+  if (!publications.includes(heading)) problems.push(`Publications missing section: ${heading}`);
+}
+const highlightCount = (publications.match(/class="publication-highlight"/g) || []).length;
+if (highlightCount !== 2) problems.push(`Expected two first-author highlights, found ${highlightCount}`);
+for (const title of ['Neglected atmospheric microplastic pollution', 'How climate change affects parasites', 'A review of medicinal plants', 'On-road emissions of CO']) {
+  if (!publications.includes(title)) problems.push(`Missing coauthored publication: ${title}`);
+}
+const teaching = fs.readFileSync(path.join(root, 'teaching/index.html'), 'utf8');
+for (const course of ['ENGM 530', 'MECE 371', 'MECE 420', 'MECE 390', 'NEN 100']) {
+  if (!teaching.includes(course)) problems.push(`Missing teaching course: ${course}`);
+}
 if (problems.length) throw new Error(problems.join('\n'));
 console.log(`Checked ${htmlFiles.length} HTML pages, local links, owner identity, and live résumé navigation.`);

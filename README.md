@@ -4,9 +4,10 @@ This repository uses the forked Jekyll academic website layout and is published 
 
 - Website: https://minzahaider.github.io/
 - Site identity and résumé link: `_config.yml`
-- Homepage, biography, research, publications, talks, and contact: `_pages/`
+- Homepage, research areas, publications, teaching and experience, and contact: `_pages/`
 - Sidebar profile: `_data/pi.yml`
 - Publications: `_data/publist.yml`
+- Reports and presentations: `_data/technical_reports.yml`, `_data/conference_talks.yml`, `_data/poster_presentations.yml`
 
 ## Résumé
 
@@ -16,6 +17,6 @@ The **Résumé** navigation item opens the live Overleaf Viewer link. Edit and r
 
 Pull requests build the website and check the generated pages. Changes merged into `master` publish through `.github/workflows/pages.yml`. In repository Settings → Pages, select **GitHub Actions** as the source.
 
-The original template expects Jekyll 3. Its layout and stylesheet are retained. GitHub's supported Jekyll Pages action supplies the build environment, so Ruby does not need to be installed on your computer.
+The site uses the original template's Jekyll 3 and Bootstrap structure with a light academic stylesheet and a shorter navigation menu. GitHub's supported Jekyll Pages action supplies the build environment, so Ruby does not need to be installed on your computer.
 
 The template's MIT notice and acknowledgements remain in `_includes/README.md` and on the website acknowledgements page.

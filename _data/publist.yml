@@ -1,11 +1,38 @@
 - title: A framework for analyzing the market penetration of low-carbon road vehicles
-  authors: Minza Haider, Matthew Davis, Amit Kumar
+  authors: "<strong>Haider M</strong>, Davis M, Kumar A"
   display: Journal of Cleaner Production 509, 145593
   year: 2025
   doi: 10.1016/j.jclepro.2025.145593
+  highlight: true
+  summary: Compares vehicle ownership costs and technology adoption across nine policy scenarios in Alberta through 2050. The study finds that zero-emission vehicle sales mandates produce a stronger transition than carbon pricing or purchase incentives alone.
 
 - title: Development of a framework to assess the greenhouse gas mitigation potential from the adoption of low-carbon road vehicles in a hydrocarbon-rich region
-  authors: Minza Haider, Matthew Davis, Amit Kumar
+  authors: "<strong>Haider M</strong>, Davis M, Kumar A"
   display: Applied Energy 358, 122335
   year: 2024
   doi: 10.1016/j.apenergy.2023.122335
+  highlight: true
+  summary: Connects vehicle adoption with upstream fuel production to assess the energy use and greenhouse gas implications of road-transport policies. Applied to Alberta, the framework compares carbon pricing, purchase incentives and zero-emission vehicle sales mandates across nine scenarios through 2050.
+
+- title: Neglected atmospheric microplastic pollution in South Asia reflects a wider failure
+  authors: "Mehmood T, Peng L, Salam A, Prakash J, <strong>Haider M</strong>"
+  display: Ecological Informatics 73, 101949
+  year: 2023
+  doi: 10.1016/j.ecoinf.2022.101949
+
+- title: "How climate change affects parasites: the case of trematode parasite Clinostomum complanatum and its fish host Trichogaster fasiatus"
+  authors: "Rizvi A, Chaudhary R, <strong>Haider M</strong>, Naseem I"
+  display: Journal of Parasitic Diseases 44, 476–480
+  year: 2020
+  doi: 10.1007/s12639-020-01214-8
+
+- title: A review of medicinal plants used by tribal people of South Gujarat, India
+  authors: "Chaudhary R, Kazi A, <strong>Haider M</strong>"
+  display: UniMed–Kulliyat, Aligarh Muslim University. ISSN 2249-5703
+  year: 2020
+
+- title: "On-road emissions of CO, CO2 and NOX from four wheeler and emission estimates for Delhi"
+  authors: "Jaiprakash, Habib G, Kumar A, Sharma A, <strong>Haider M</strong>"
+  display: Journal of Environmental Sciences 53, 39–47
+  year: 2017
+  doi: 10.1016/j.jes.2016.01.034

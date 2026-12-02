@@ -1,34 +1,74 @@
 - title: A strategy assessment to decarbonize road transport in Alberta
+  authors: "<strong>Haider M*</strong>, Davis M, Kumar A"
   conf: Canadian Hydrogen Convention
   location: Edmonton, Canada
+  date: April 25–27, 2023
   year: 2023
   url: https://www.hydrogenexpo.com/speakers-2023/2023-technical-course-speakers/minza-haider/
 
 - title: Assessment of decarbonizing the road transportation sector using low carbon fuels
-  conf: International Conference on Applied Energy
+  authors: "<strong>Haider M*</strong>, Davis M, Kumar A"
+  conf: International Conference on Applied Energy (ICAE 2022)
   location: Germany
+  date: August 8–11, 2022
   year: 2022
+  virtual: true
   url: https://applied-energy.org/icae2022/wp-content/uploads/2022/08/ICAE-2022-Program-Book-V2_2022-08-09.pdf
 
 - title: Greenhouse gas intensity and share of low-carbon technology vehicles in 2050
+  authors: "<strong>Haider M*</strong>, Davis M, Kumar A"
   conf: Canadian Hydrogen Convention
   location: Edmonton, Canada
+  date: April 26–28, 2022
   year: 2022
   url: https://www.hydrogenexpo.com/speakers-2022/2022-technical-course-speakers/minza-haider/
 
-- title: Long-term energy transition in road transportation by 2050
-  conf: International Conference on Applied Energy
+- title: "Long-term energy transition in road transportation by 2050: a system-wide cost, market share, and greenhouse gas emission comparison of conventional, battery electric and hydrogen fuel-cell vehicles"
+  authors: "<strong>Haider M*</strong>, Davis M, Kumar A"
+  conf: International Conference on Applied Energy (ICAE 2021)
   location: Thailand
+  date: November 29–December 2, 2021
   year: 2021
+  virtual: true
   url: https://huihongxun.github.io/files/Professional_Activities/ICAE2021-Program-Book.pdf
 
-- title: Projections of cost of ownership, GHG intensity, and market share of vehicles
+- title: Projections of cost of ownership; GHG intensity; and market share of vehicles in the passenger and freight transportation sectors
+  authors: "<strong>Haider M*</strong>, Davis M, Kumar A"
   conf: Future Energy Systems Research Symposium
   location: Edmonton, Canada
+  date: September 20, 2021
   year: 2021
+  virtual: true
   url: "https://forum.futureenergysystems.ca/index.php/Special:Products#/Activity/5032"
 
-- title: The development of data-intensive models for GHG analysis
-  conf: NSERC/Cenovus/Alberta Innovates Workshop
+- title: The development of data-intensive models for the estimation of GHG intensity, cost and market shares of vehicles in the passenger and freight transportation sectors by 2050
+  authors: "<strong>Haider M*</strong>, Davis M, Kumar A"
+  conf: NSERC/Cenovus/Alberta Innovates IRC in Energy and Environmental Systems Engineering Workshop
   location: Edmonton, Canada
+  date: June 28, 2021
   year: 2021
+  virtual: true
+
+- title: Identification and assessment of opportunities for hydrogen in Alberta’s economy
+  authors: "Davis M*, Okunlola A*, Di Lullo G*, Giwa T, Anaya K, Oni AO*, Gemechu E, <strong>Haider M</strong>, Mehedi T, Kumar A*"
+  conf: ADOE Webinar on Hydrogen for the Government of Alberta
+  location: Edmonton, Canada
+  date: May 13, 2021
+  year: 2021
+  virtual: true
+
+- title: Identification and assessment of opportunities for hydrogen in Alberta’s economy
+  authors: "Davis M*, Okunlola A*, Di Lullo G*, Giwa T, Anaya K, Oni AO*, Gemechu E, <strong>Haider M</strong>, Mehedi T, Kumar A*"
+  conf: ADOE Industry Webinar on Hydrogen
+  location: Edmonton, Canada
+  date: May 6, 2021
+  year: 2021
+  virtual: true
+
+- title: On Road Emissions Measurement from Diesel, Gasoline and CNG Passenger Cars
+  authors: "Jaiprakash*, Habib G, Kumar A, Sharma A, <strong>Haider M*</strong>"
+  conf: International Workshop on Assessing the Impact of Aerosols and Changing Climate on Monsoon and Extreme Events
+  location: Gurgaon, India
+  date: January 2015
+  year: 2015
+  url: https://doi.org/10.13140/2.1.5163.5520
