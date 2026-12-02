@@ -11,8 +11,6 @@ I am an energy systems analyst and PhD researcher in Engineering Management at t
 
 I develop analytical frameworks and energy-system models using LEAP, Python and Excel to compare technology adoption, policy effectiveness, infrastructure requirements and long-term costs across battery-electric, hydrogen fuel-cell and low-carbon-fuel pathways. My current work develops transportation energy-modelling methodologies and examines how machine-learning approaches can inform energy-system analysis.
 
-## Media engagement
-
 {% include media-carousel.html %}
 
 ## Research focus
