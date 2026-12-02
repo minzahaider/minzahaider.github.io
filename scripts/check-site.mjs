@@ -38,7 +38,7 @@ if (!home.includes('overleaf.com/project/6b0f5c73d013cd855cb37364/share#')) prob
 if (!home.includes('Résumé')) problems.push('Homepage missing Résumé label');
 if ((home.match(/<img\b[^>]*class="media-slide-image"/g) || []).length !== 2) problems.push('Homepage media slideshow images were not rendered');
 const publications = fs.readFileSync(path.join(root, 'publications/index.html'), 'utf8');
-for (const heading of ['Full list of publications', 'Conferences and presentations', 'Technical reports', 'Innovation']) {
+for (const heading of ['Paper publications', 'Other publications', 'Conferences and presentations', 'Technical reports', 'Innovation']) {
   if (!publications.includes(heading)) problems.push(`Publications missing section: ${heading}`);
 }
 const highlightCount = (publications.match(/class="publication-highlight"/g) || []).length;

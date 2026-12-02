@@ -7,7 +7,7 @@ permalink: /publications/
 
 # Publications
 
-Find the [full list of publications](#full-list-of-publications) below.
+Find the [full list of publications](#paper-publications) below.
 
 <div class="row publication-highlights">
 {% for paper in site.data.publist %}{% if paper.highlight %}
@@ -24,10 +24,24 @@ Find the [full list of publications](#full-list-of-publications) below.
 {% endif %}{% endfor %}
 </div>
 
-## Full list of publications
+## Paper publications
 
-<div class="publication-list">
-{% for paper in site.data.publist %}
+<div class="publication-list paper-publications">
+{% assign paper_publications = site.data.publist | where: "category", "paper" %}
+{% for paper in paper_publications %}
+<p class="publication-entry">
+  <strong>{{ paper.title | escape }}</strong><br>
+  <em>{{ paper.authors }}</em><br>
+  {% if paper.doi %}<a href="https://doi.org/{{ paper.doi }}">{{ paper.display | escape }} ({{ paper.year }})</a>{% else %}{{ paper.display | escape }} ({{ paper.year }}){% endif %}
+</p>
+{% endfor %}
+</div>
+
+## Other publications
+
+<div class="publication-list other-publications">
+{% assign other_publications = site.data.publist | where: "category", "other" %}
+{% for paper in other_publications %}
 <p class="publication-entry">
   <strong>{{ paper.title | escape }}</strong><br>
   <em>{{ paper.authors }}</em><br>
