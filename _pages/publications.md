@@ -102,7 +102,3 @@ An asterisk (*) identifies the presenter or presenters.
 ### LEAP–Quebec energy–emissions modelling framework
 
 Co-inventor of the modelling framework developed for Quebec’s Ministry of Energy and Natural Resources (MERN). The framework combines transport technology adoption with energy and emissions modelling to assess policy scenarios through 2050. Contributions include model development, a transportation training manual, and workshops for government stakeholders.
-
-
-
-[Research]({{ '/research/' | relative_url }}) · [Teaching]({{ '/teaching/' | relative_url }}) · [Consulting]({{ '/consulting/' | relative_url }})
