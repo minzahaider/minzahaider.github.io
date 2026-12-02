@@ -1,0 +1,23 @@
+{% assign publication_count = site.data.publist | size %}
+{% assign oral_count = site.data.conference_talks | size %}
+{% assign poster_count = site.data.poster_presentations | size %}
+{% assign invited_count = site.data.invited_talks | size %}
+{% assign presentation_count = oral_count | plus: poster_count | plus: invited_count %}
+<section markdown="0" class="home-stats" aria-label="Research and consulting at a glance">
+  <div class="home-stat">
+    <span class="home-stat-value">{{ publication_count }}</span>
+    <span class="home-stat-label">Publications</span>
+  </div>
+  <div class="home-stat">
+    <span class="home-stat-value">{{ presentation_count }}</span>
+    <span class="home-stat-label">Presentations</span>
+  </div>
+  <div class="home-stat">
+    <span class="home-stat-value">{{ site.data.home_stats.research_years }}</span>
+    <span class="home-stat-label">Years in research</span>
+  </div>
+  <div class="home-stat">
+    <span class="home-stat-value">{{ site.data.home_stats.consulting_projects }}</span>
+    <span class="home-stat-label">Consulting projects</span>
+  </div>
+</section>

@@ -19,4 +19,6 @@ permalink: /
   </nav>
 </section>
 
+{% include home-stats.html %}
+
 {% include media-carousel.html %}
