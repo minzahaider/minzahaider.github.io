@@ -132,8 +132,8 @@ img { max-width: 100%; }
   border: 1px solid #c8d9cc; border-radius: 12px; background: #fff; font-size: 24px; line-height: 1; text-decoration: none;
 }
 .profile-links a:hover { background: var(--accent-soft); }
-.education-list { padding-left: 18px; margin: 0; font-size: 15px; line-height: 1.6; }
-.education-list li + li { margin-top: 12px; }
+.education-list { list-style: none; padding: 0; margin: 0; font-size: 14px; line-height: 1.5; text-align: center; color: var(--muted); }
+.education-list li + li { margin-top: 8px; }
 .research-interests-panel { padding: 28px; border: 1px solid var(--border); border-radius: var(--radius); background: #fff; }
 .research-interests-panel h2 { font-size: 25px; margin: 0 0 20px; }
 .research-keywords { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
